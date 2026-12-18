@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <svg class="actor" data-lado="izquierda" viewBox="0 0 110 106">
+    <defs>
+      <linearGradient id="ivory" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#b6bac0"/>
+        <stop offset="0.3333333333333333" stop-color="#fffaf0"/>
+        <stop offset="0.6666666666666666" stop-color="#fff"/>
+        <stop offset="1" stop-color="#cbc7c0"/>
+      </linearGradient>
+      <linearGradient id="blue" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#23618b"/>
+        <stop offset="0.5" stop-color="#7bbad2"/>
+        <stop offset="1" stop-color="#305d83"/>
+      </linearGradient>
+    </defs>
+    <style>.leg{transform-origin:53px 88px;animation:a21step .52s ease-in-out infinite alternate}.back{animation-direction:alternate-reverse}.body{animation:a21bob .52s ease-in-out infinite}.parado .leg,.parado .body{animation:none}.head{transform-origin:54px 58px;transition:transform .45s}.parado .head{transform:translateX(-1px) rotate(-4deg)}.front,.reveal,.after{opacity:0}.front,.side,.reveal{transition:opacity .4s}.parado .front,.saludo .reveal,.ayer .after{opacity:1}.parado .side,.saludo .hide{opacity:0}.arm{transform-origin:67px 67px;transition:transform .35s}.saludo .arm{animation:a21wave .36s ease-in-out infinite alternate}.saludo .drop{transform:translate(24px,45px) rotate(12deg);opacity:0;transition:transform .65s,opacity .8s}.saludo .run{transform:translateX(26px);transition:transform 2.2s ease-out}.saludo .star{animation:a21star 2s ease-out infinite}.saludo .hop{animation:a21hop .55s ease-out 1}.saludo .wink{animation:a21blink 1.6s ease infinite}.saludo .leaf{transform:rotate(-18deg);transform-origin:58px 90px;transition:transform .6s}@keyframes a21step{from{transform:rotate(-15deg)}to{transform:rotate(15deg)}}@keyframes a21bob{50%{transform:translateY(1.7px)}}@keyframes a21wave{from{transform:rotate(-64deg)}to{transform:rotate(-88deg)}}@keyframes a21star{0%{opacity:0;transform:translate(-8px,-4px)}35%{opacity:1}95%,100%{opacity:0;transform:translate(22px,12px)}}@keyframes a21hop{40%{transform:translateY(-8px)}}@keyframes a21blink{50%{opacity:.45}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="53" cy="105" rx="24" ry="1.25" fill="#45404c" opacity=".19"/>
+      <g class="body" >
+        <path d="M26 70q-10-1-12 9" fill="none" stroke="#467690" stroke-width="2"></path><ellipse cx="48" cy="75" rx="25" ry="20" fill="url(#blue)" />
+        <rect x="29" y="82" width="9" height="24" rx="4" fill="url(#blue)"/>
+        <rect x="54" y="82" width="9" height="24" rx="4" fill="url(#blue)"/>
+        <ellipse cx="63" cy="57" rx="20" ry="18" fill="url(#blue)" />
+        <ellipse cx="52" cy="59" rx="12" ry="15" fill="#6896b9" />
+        <path d="M75 58q0 27 15 15" fill="none" stroke="url(#blue)" stroke-width="8" />
+        <ellipse cx="69" cy="53" rx="2" ry="2.4" fill="#26313e" />
+        <ellipse cx="69.55" cy="52.3" rx="0.6" ry="0.7" fill="#fff" />
+        <path d="M27 67q12-4 26-1l-1 16q-14 3-24 0z" fill="#eff0f8" stroke="#505a84" stroke-width="1"></path><g transform="translate(28 61.5) scale(1)" aria-label="php"><text x="12" y="16" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#474e79">PHP</text></g>
+      </g>
+      <g class="reveal" >
+        <text x="93" y="56" text-anchor="middle" fill="#26313e" font-family="system-ui,sans-serif" font-weight="800" font-size="21">;</text>
+      </g>
+      <g class="" >
+        <rect x="70" y="80" width="36" height="14" rx="3" fill="#26313e"/>
+        <text x="86" y="90" text-anchor="middle" fill="#d4fadd" font-family="system-ui,sans-serif" font-weight="800" font-size="7">echo</text>
+        <g class="reveal" >
+          <text x="100" y="90" text-anchor="middle" fill="#ffecad" font-family="system-ui,sans-serif" font-weight="800" font-size="7">;</text>
+        </g>
+      </g>
+    </g>
+  </svg>
+</svg>
+
+

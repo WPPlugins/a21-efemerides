@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <svg class="actor" data-lado="izquierda" viewBox="0 0 110 113">
+    <defs>
+      <linearGradient id="ivory" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#b6bac0"/>
+        <stop offset="0.3333333333333333" stop-color="#fffaf0"/>
+        <stop offset="0.6666666666666666" stop-color="#fff"/>
+        <stop offset="1" stop-color="#cbc7c0"/>
+      </linearGradient>
+      <linearGradient id="skin" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#bc8169"/>
+        <stop offset="0.5" stop-color="#ffdfb6"/>
+        <stop offset="1" stop-color="#edae8a"/>
+      </linearGradient>
+      <linearGradient id="gold" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#ab8040"/>
+        <stop offset="0.3333333333333333" stop-color="#ffe3a0"/>
+        <stop offset="0.6666666666666666" stop-color="#e8b75b"/>
+        <stop offset="1" stop-color="#ac8149"/>
+      </linearGradient>
+      <linearGradient id="steel" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#3e5261"/>
+        <stop offset="0.3333333333333333" stop-color="#acc9ce"/>
+        <stop offset="0.6666666666666666" stop-color="#69858e"/>
+        <stop offset="1" stop-color="#394653"/>
+      </linearGradient>
+      <linearGradient id="purple" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#513767"/>
+        <stop offset="0.5" stop-color="#ae8dbf"/>
+        <stop offset="1" stop-color="#634774"/>
+      </linearGradient>
+      <linearGradient id="blue" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#23618b"/>
+        <stop offset="0.5" stop-color="#7bbad2"/>
+        <stop offset="1" stop-color="#305d83"/>
+      </linearGradient>
+      <linearGradient id="boot" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#696677"/>
+        <stop offset="0.5" stop-color="#383838"/>
+        <stop offset="1" stop-color="#252537"/>
+      </linearGradient>
+      <pattern id="felt" width="5" height="4" patternUnits="userSpaceOnUse">
+        <path d="m1 1 1-.5m1.6 2 .7-.4" stroke="#fff" opacity=".19" stroke-width=".6"/>
+      </pattern>
+    </defs>
+    <style>.extra-meteoro{opacity:0}.maximo.saludo .extra-meteoro{opacity:1}.extra-meteoro .star{animation-delay:.9s}.leg{transform-origin:53px 88px;animation:a21step .52s ease-in-out infinite alternate}.back{animation-direction:alternate-reverse}.body{animation:a21bob .52s ease-in-out infinite}.parado .leg,.parado .body{animation:none}.head{transform-origin:54px 58px;transition:transform .45s}.parado .head{transform:translateX(-1px) rotate(-4deg)}.front,.reveal,.after{opacity:0}.front,.side,.reveal{transition:opacity .4s}.parado .front,.saludo .reveal,.ayer .after{opacity:1}.parado .side,.saludo .hide{opacity:0}.arm{transform-origin:67px 67px;transition:transform .35s}.saludo .arm{animation:a21wave .36s ease-in-out infinite alternate}.saludo .drop{transform:translate(24px,45px) rotate(12deg);opacity:0;transition:transform .65s,opacity .8s}.saludo .run{transform:translateX(26px);transition:transform 2.2s ease-out}.saludo .star{animation:a21star 2s ease-out infinite}.saludo .hop{animation:a21hop .55s ease-out 1}.saludo .wink{animation:a21blink 1.6s ease infinite}.saludo .leaf{transform:rotate(-18deg);transform-origin:58px 90px;transition:transform .6s}@keyframes a21step{from{transform:rotate(-15deg)}to{transform:rotate(15deg)}}@keyframes a21bob{50%{transform:translateY(1.7px)}}@keyframes a21wave{from{transform:rotate(-64deg)}to{transform:rotate(-88deg)}}@keyframes a21star{0%{opacity:0;transform:translate(-8px,-4px)}35%{opacity:1}95%,100%{opacity:0;transform:translate(22px,12px)}}@keyframes a21hop{40%{transform:translateY(-8px)}}@keyframes a21blink{50%{opacity:.45}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="53" cy="112" rx="24" ry="1.25" fill="#45404c" opacity=".19"/>
+      <g class="leg back" >
+        <path d="M44 85l-2 17" fill="none" stroke="url(#blue)" stroke-width="10" />
+        <path d="M37 99q5 2 11 0l1 7 6 3q2 2 0 4h-19z" fill="url(#boot)"  />
+        <path d="M40 104h5" fill="none" stroke="#81848a" stroke-width="1.2" />
+      </g>
+      <g class="leg" >
+        <path d="M59 85l-2 17" fill="none" stroke="url(#blue)" stroke-width="10" />
+        <path d="M52 99q5 2 11 0l1 7 6 3q2 2 0 4h-19z" fill="url(#boot)"  />
+        <path d="M55 104h5" fill="none" stroke="#81848a" stroke-width="1.2" />
+      </g>
+      <g class="body" >
+        <path d="M43 58q-13 8-16 33 17 10 52 3 2-23-14-35z" fill="url(#blue)"  />
+        <path d="M43 58q-13 8-16 33 17 10 52 3 2-23-14-35z" fill="url(#felt)"  />
+        <path d="M65 70l12-5" fill="none" stroke="url(#gold)" stroke-width="3" />
+        <g class="head" >
+          <ellipse cx="56" cy="44" rx="17" ry="18" fill="url(#skin)" />
+          <g class="side" >
+            <ellipse cx="65" cy="41" rx="2" ry="2.4" fill="#26313e" />
+            <ellipse cx="65.55" cy="40.3" rx="0.6" ry="0.7" fill="#fff" />
+            <ellipse cx="72" cy="46" rx="5" ry="3.8" fill="url(#skin)" />
+          </g>
+          <g class="front" >
+            <ellipse cx="50" cy="41" rx="2" ry="2.4" fill="#26313e" />
+            <ellipse cx="50.55" cy="40.3" rx="0.6" ry="0.7" fill="#fff" />
+            <ellipse cx="62" cy="41" rx="2" ry="2.4" fill="#26313e" />
+            <ellipse cx="62.55" cy="40.3" rx="0.6" ry="0.7" fill="#fff" />
+            <ellipse cx="57" cy="46" rx="4" ry="3.5" fill="url(#skin)" />
+            <path d="M51 53q6 4 11-1" fill="none" stroke="#26313e" stroke-width="1.3" />
+          </g>
+          <path d="M36 34q-1-20 17-22 16 0 17 19l11 4z" fill="url(#purple)"  />
+          <g class="" transform="translate(53 23)">
+            <path d="M0-5l1.5 3.5L5 0 1.5 1.3 0 5-1.6 1.3-5 0l3.4-1.5z" fill="url(#gold)"  />
+            <path d="M-3-1l-10-4" fill="none" stroke="#e5ad54" stroke-width="1.2" />
+          </g>
+        </g>
+        <g class="arm" >
+          <path d="M67 67l7 10 6-2" fill="none" stroke="url(#blue)" stroke-width="8" />
+          <ellipse cx="82" cy="74" rx="4.7" ry="3.7" fill="url(#skin)" />
+        </g>
+      </g>
+      <g class="leaf" >
+        <path d="M78 77l-13 32m13-32 14 32m-14-32-1 35" fill="none" stroke="url(#boot)" stroke-width="3" />
+        <path d="M67 75l26-17" fill="none" stroke="url(#steel)" stroke-width="8" />
+        <path d="M89 57l5 8" fill="none" stroke="#26313e" stroke-width="4" />
+        
+      </g>
+      <g class="reveal" >
+        <g class="star" >
+          <g class="" transform="translate(77 20)">
+            <path d="M0-5l1.5 3.5L5 0 1.5 1.3 0 5-1.6 1.3-5 0l3.4-1.5z" fill="url(#gold)"  />
+            <path d="M-3-1l-10-4" fill="none" stroke="#e5ad54" stroke-width="1.2" />
+          </g>
+          <g class="" transform="translate(91 12)">
+            <path d="M0-5l1.5 3.5L5 0 1.5 1.3 0 5-1.6 1.3-5 0l3.4-1.5z" fill="url(#gold)"  />
+            <path d="M-3-1l-10-4" fill="none" stroke="#e5ad54" stroke-width="1.2" />
+          </g>
+        </g>
+      </g>
+      <g class="extra-meteoro" >
+        <g class="star" >
+          <g class="" transform="translate(52 12)">
+            <path d="M0-5l1.5 3.5L5 0 1.5 1.3 0 5-1.6 1.3-5 0l3.4-1.5z" fill="url(#gold)"  />
+            <path d="M-3-1l-10-4" fill="none" stroke="#e5ad54" stroke-width="1.2" />
+          </g>
+        </g>
+      </g><g ><rect x="1" y="1" width="39" height="34" rx="6" fill="#25364b"></rect><path d="M13 19L20 12L29 14L34 6" fill="none" stroke="#91a7ba" stroke-width="0.9"></path><ellipse cx="13" cy="19" rx="1.4" ry="1.4" fill="#ffe5ac"></ellipse><ellipse cx="20" cy="12" rx="1.4" ry="1.4" fill="#ffe5ac"></ellipse><ellipse cx="29" cy="14" rx="1.4" ry="1.4" fill="#ffe5ac"></ellipse><ellipse cx="34" cy="6" rx="1.4" ry="1.4" fill="#ffe5ac"></ellipse><text x="19" y="32" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="750" font-size="5" fill="#b7d2df">PER</text></g>
+    </g>
+  </svg>
+</svg>
+

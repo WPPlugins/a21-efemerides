@@ -1,0 +1,17 @@
+A21 Efemérides · Andy García
+Original illustrations and code distributed under GPL-2.0-or-later.
+The event names identify products, services and organizations discussed in
+the calendar. All trademarks remain the property of their respective owners.
+No endorsement or affiliation is implied. The WordPress, WooCommerce and
+PHP anniversary drawings use plain text labels instead of logo artwork.
+
+Andy21 site icon (andy21.png): Andy García, https://www.andy21.com/
+Included as local author identification on the settings page only.
+Author portrait (andy-garcia.webp): Andy García, local copy of the public Gravatar image.
+
+Course image (curso.webp), local derivative of the Andy21 course cover:
+https://www.andy21.com/wp-content/uploads/2026/07/Curso-de-WordPress-desde-cero.jpg
+
+The publisher confirms GPL-2.0-or-later distribution rights for the portrait,
+site icon and course cover, including their graphic elements. These assets
+are bundled locally. No endorsement by the named organizations is implied.

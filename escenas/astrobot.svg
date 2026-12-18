@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <svg class="actor" data-lado="derecha" viewBox="0 0 110 108">
+    <defs>
+      <linearGradient id="ivory" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#b6bac0"/>
+        <stop offset="0.3333333333333333" stop-color="#fffaf0"/>
+        <stop offset="0.6666666666666666" stop-color="#fff"/>
+        <stop offset="1" stop-color="#cbc7c0"/>
+      </linearGradient>
+      <linearGradient id="gold" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#ab8040"/>
+        <stop offset="0.3333333333333333" stop-color="#ffe3a0"/>
+        <stop offset="0.6666666666666666" stop-color="#e8b75b"/>
+        <stop offset="1" stop-color="#ac8149"/>
+      </linearGradient>
+      <linearGradient id="steel" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#3e5261"/>
+        <stop offset="0.3333333333333333" stop-color="#acc9ce"/>
+        <stop offset="0.6666666666666666" stop-color="#69858e"/>
+        <stop offset="1" stop-color="#394653"/>
+      </linearGradient>
+      <linearGradient id="blue" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#23618b"/>
+        <stop offset="0.5" stop-color="#7bbad2"/>
+        <stop offset="1" stop-color="#305d83"/>
+      </linearGradient>
+      <linearGradient id="boot" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#696677"/>
+        <stop offset="0.5" stop-color="#383838"/>
+        <stop offset="1" stop-color="#252537"/>
+      </linearGradient>
+    </defs>
+    <style>.leg{transform-origin:53px 88px;animation:a21step .52s ease-in-out infinite alternate}.back{animation-direction:alternate-reverse}.body{animation:a21bob .52s ease-in-out infinite}.parado .leg,.parado .body{animation:none}.head{transform-origin:54px 58px;transition:transform .45s}.parado .head{transform:translateX(-1px) rotate(-4deg)}.front,.reveal,.after{opacity:0}.front,.side,.reveal{transition:opacity .4s}.parado .front,.saludo .reveal,.ayer .after{opacity:1}.parado .side,.saludo .hide{opacity:0}.arm{transform-origin:67px 67px;transition:transform .35s}.saludo .arm{animation:a21wave .36s ease-in-out infinite alternate}.saludo .drop{transform:translate(24px,45px) rotate(12deg);opacity:0;transition:transform .65s,opacity .8s}.saludo .run{transform:translateX(26px);transition:transform 2.2s ease-out}.saludo .star{animation:a21star 2s ease-out infinite}.saludo .hop{animation:a21hop .55s ease-out 1}.saludo .wink{animation:a21blink 1.6s ease infinite}.saludo .leaf{transform:rotate(-18deg);transform-origin:58px 90px;transition:transform .6s}@keyframes a21step{from{transform:rotate(-15deg)}to{transform:rotate(15deg)}}@keyframes a21bob{50%{transform:translateY(1.7px)}}@keyframes a21wave{from{transform:rotate(-64deg)}to{transform:rotate(-88deg)}}@keyframes a21star{0%{opacity:0;transform:translate(-8px,-4px)}35%{opacity:1}95%,100%{opacity:0;transform:translate(22px,12px)}}@keyframes a21hop{40%{transform:translateY(-8px)}}@keyframes a21blink{50%{opacity:.45}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <g class="" transform="translate(110 0) scale(-1 1)">
+        <ellipse cx="53" cy="107" rx="24" ry="1.25" fill="#45404c" opacity=".19"/>
+        <rect x="27" y="94" width="12" height="14" rx="4" fill="url(#boot)"/>
+        <rect x="67" y="94" width="12" height="14" rx="4" fill="url(#boot)"/>
+        <path d="M32 61q0-26 21-26c20 0 23 14 23 26z" fill="url(#steel)"  />
+        <rect x="32" y="61" width="44" height="36" rx="6" fill="url(#ivory)"/>
+        <rect x="40" y="65" width="27" height="9" rx="2" fill="url(#blue)"/>
+        <rect x="47" y="78" width="13" height="9" rx="2" fill="url(#ivory)"/>
+        <text transform="translate(107 0) scale(-1 1)" x="53.5" y="85" text-anchor="middle" fill="#26313e" font-family="system-ui,sans-serif" font-weight="800" font-size="7">21</text>
+        <ellipse cx="62" cy="49" rx="6" ry="6" fill="#26313e" />
+        <ellipse cx="63" cy="47" rx="2" ry="2" fill="#b3eee3" />
+        <g class="reveal" >
+          <g class="" transform="translate(84 38)">
+            <path d="M0-5l1.5 3.5L5 0 1.5 1.3 0 5-1.6 1.3-5 0l3.4-1.5z" fill="url(#gold)"  />
+            <path d="M-3-1l-10-4" fill="none" stroke="#e5ad54" stroke-width="1.2" />
+          </g>
+          <g class="" transform="translate(92 30)">
+            <path d="M0-5l1.5 3.5L5 0 1.5 1.3 0 5-1.6 1.3-5 0l3.4-1.5z" fill="url(#gold)"  />
+            <path d="M-3-1l-10-4" fill="none" stroke="#e5ad54" stroke-width="1.2" />
+          </g>
+        </g>
+      </g><path d="M37 67v19m34-19v19" fill="none" stroke="#8a99a7" stroke-width="1"></path><rect x="45" y="88" width="16" height="3" rx="1" fill="#6794aa"></rect>
+    </g>
+  </svg>
+</svg>
+

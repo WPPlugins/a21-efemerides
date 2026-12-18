@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<svg class="actor" data-lado="izquierda" viewBox="0 0 210 145">
+  <defs>
+    <radialGradient id="miel" cx=".35" cy=".29" r=".75">
+      <stop stop-color="#ffe4ae"/><stop offset=".68" stop-color="#edaf6d"/><stop offset="1" stop-color="#bc6b39"/>
+    </radialGradient>
+    <radialGradient id="nata" cx=".45" cy=".32" r=".78">
+      <stop stop-color="white"/><stop offset=".65" stop-color="#fffaf0"/><stop offset="1" stop-color="#b9acaa"/>
+    </radialGradient>
+    <linearGradient id="metal">
+      <stop stop-color="#182441"/><stop offset=".4" stop-color="#526682"/><stop offset="1" stop-color="#101c31"/>
+    </linearGradient>
+    <g id="ojo">
+      <ellipse rx="6" ry="7" fill="#584736"/><ellipse rx="5" ry="6" fill="#b3ad62"/>
+      <ellipse rx="3" ry="6" fill="#271c1b"/><circle cx="-2" cy="-3" r="1.7" fill="white"/>
+    </g>
+    <g id="cabeza">
+      <path d="M-25 -9 Q-32 -36 -27 -36 L-10 -23 Q0 -26 10 -23 L28 -36 Q31 -31 25 -8 C39 32 -37 32 -25 -9" fill="var(--pelo)" stroke="#896443" stroke-width=".8"/>
+      <path fill="var(--marca)" d="M-26 -10L-28 -35L-10 -23L-3 -24L-14 -12ZM8 -23L28 -35L22 -13L13 -12Z"/>
+      <path fill="#ea9585" d="M-23 -14L-26 -30L-14 -20ZM22 -15L26 -30L15 -20Z"/>
+      <path fill="#b56835" opacity="var(--rayas)" d="M-9 -22L-4 -9L-3 -23L1 -13L4 -23L6 -11L11 -22ZM-26 0L-17 4L-24 5ZM26 0L17 4L24 5Z"/>
+      <path fill="#ebaa70" opacity="var(--mancha)" d="M-11 -22L-3 -24L-4 -14L-16 -12ZM8 -21L13 -13L6 -15Z"/>
+      <g class="mirada">
+        <g class="parpado"><use href="#ojo" x="-11" y="-3"/><use href="#ojo" x="11" y="-3"/></g>
+        <ellipse cy="9" rx="13" ry="8" fill="#fff6e5"/>
+        <path d="M-4 4Q0 2 4 4L0 8Z" fill="#d97874"/>
+        <path d="M-5 10Q-2 13 0 8Q3 13 6 10M-9 7L-32 4M-9 10L-30 13M9 7L32 4M9 10L30 13" stroke="#755441" fill="none" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g id="cola" fill="none" stroke-linecap="round" stroke-width="10">
+      <path d="M0 0Q-28 4 -27 -24T-19 -47" stroke="var(--punta)"/>
+      <path d="M0 0Q-28 4 -27 -24T-19 -47" stroke="#e9a76a" stroke-dasharray="6 14"/>
+    </g>
+  </defs>
+  <style>
+    .pasajero,.invertir .peaton{--pelo:url(#miel);--rayas:1;--mancha:0;--marca:transparent;--punta:#b96834}
+    .peaton,.invertir .pasajero{--pelo:url(#nata);--rayas:0;--mancha:1;--marca:#514846;--punta:#393437}
+    .mirada{transform:translateX(3px)}
+    .parado .mirada,.saludo .mirada{transform:none}
+    @media(prefers-reduced-motion:no-preference){
+      .paso,.rabo,.toque,.cepillo,.parpado{transform-box:fill-box;transform-origin:50% 0}
+      .paso{animation:pisar .38s ease-in-out infinite alternate}
+      .otro{animation-delay:-.38s}
+      .parado .paso{animation:none}
+      .rabo{transform-origin:90% 95%;animation:cola 1.4s ease-in-out infinite alternate}
+      .saludo .toque{animation:pata 1s ease-in-out infinite alternate}
+      .cepillo,.parpado{transform-origin:center}
+      .cepillo{animation:girar 2s linear infinite}
+      .parpado{animation:ojos 4s infinite}
+      @keyframes pisar{from{transform:rotate(-19deg)}to{transform:rotate(19deg)}}
+      @keyframes cola{to{transform:rotate(13deg)}}
+      @keyframes pata{to{transform:rotate(30deg)}}
+      @keyframes girar{to{transform:rotate(360deg)}}
+      @keyframes ojos{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+    }
+  </style>
+  <ellipse cx="104" cy="139" rx="99" ry="5" fill="#0c1526" opacity=".19"/>
+  <path class="cepillo" d="M85 127L109 141M85 141L109 127M97 122V145" stroke="#546980" stroke-width="3"/>
+  <rect x="4" y="106" width="103" height="33" rx="15" fill="url(#metal)"/>
+  <ellipse cx="55" cy="108" rx="51" ry="12" fill="#738699" stroke="#192e48" stroke-width="2"/>
+  <path d="M10 122Q34 129 77 125" stroke="#59ffec" stroke-width="2" fill="none"/>
+  <text x="79" y="133" font-size="13" fill="white" font-weight="bold">21</text>
+  <g class="pasajero">
+    <g transform="translate(36 99)"><use class="rabo" href="#cola"/></g>
+    <ellipse cx="54" cy="81" rx="29" ry="29" fill="var(--pelo)"/>
+    <ellipse cx="58" cy="83" rx="14" ry="22" fill="#fff5df"/>
+    <rect x="43" y="79" width="14" height="33" rx="7" fill="var(--pelo)"/>
+    <path class="toque" d="M72 79Q85 92 101 76" fill="none" stroke="var(--pelo)" stroke-width="14" stroke-linecap="round"/>
+    <use href="#cabeza" x="59" y="48"/>
+  </g>
+  <g class="peaton">
+    <g transform="translate(137 111)"><use class="rabo" href="#cola"/></g>
+    <g fill="var(--pelo)">
+      <rect class="paso otro" x="131" y="101" width="13" height="37" rx="6"/>
+      <rect class="paso" x="167" y="101" width="13" height="37" rx="6"/>
+      <ellipse cx="151" cy="101" rx="34" ry="21"/>
+      <rect class="paso" x="121" y="102" width="14" height="38" rx="7"/>
+      <rect class="paso otro" x="155" y="102" width="14" height="38" rx="7"/>
+    </g>
+    <use href="#cabeza" x="171" y="76"/>
+  </g>
+</svg></svg>

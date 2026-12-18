@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <svg class="actor grupo" data-lado="izquierda" viewBox="0 0 188 110">
+    <defs>
+      <linearGradient id="ivory" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#b6bac0"/>
+        <stop offset="0.3333333333333333" stop-color="#fffaf0"/>
+        <stop offset="0.6666666666666666" stop-color="#fff"/>
+        <stop offset="1" stop-color="#cbc7c0"/>
+      </linearGradient>
+      <linearGradient id="skin" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#bc8169"/>
+        <stop offset="0.5" stop-color="#ffdfb6"/>
+        <stop offset="1" stop-color="#edae8a"/>
+      </linearGradient>
+      <linearGradient id="gold" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#ab8040"/>
+        <stop offset="0.3333333333333333" stop-color="#ffe3a0"/>
+        <stop offset="0.6666666666666666" stop-color="#e8b75b"/>
+        <stop offset="1" stop-color="#ac8149"/>
+      </linearGradient>
+      <linearGradient id="jade" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#244951"/>
+        <stop offset="0.5" stop-color="#67ac9b"/>
+        <stop offset="1" stop-color="#355568"/>
+      </linearGradient>
+      <linearGradient id="purple" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#513767"/>
+        <stop offset="0.5" stop-color="#ae8dbf"/>
+        <stop offset="1" stop-color="#634774"/>
+      </linearGradient>
+      <linearGradient id="blue" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#23618b"/>
+        <stop offset="0.5" stop-color="#7bbad2"/>
+        <stop offset="1" stop-color="#305d83"/>
+      </linearGradient>
+      <linearGradient id="boot" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#696677"/>
+        <stop offset="0.5" stop-color="#383838"/>
+        <stop offset="1" stop-color="#252537"/>
+      </linearGradient>
+      <pattern id="felt" width="5" height="4" patternUnits="userSpaceOnUse">
+        <path d="m1 1 1-.5m1.6 2 .7-.4" stroke="#fff" opacity=".19" stroke-width=".6"/>
+      </pattern>
+    </defs>
+    <style>.leg{transform-origin:53px 88px;animation:a21step .52s ease-in-out infinite alternate}.back{animation-direction:alternate-reverse}.body{animation:a21bob .52s ease-in-out infinite}.parado .leg,.parado .body{animation:none}.head{transform-origin:54px 58px;transition:transform .45s}.parado .head{transform:translateX(-1px) rotate(-4deg)}.front,.reveal,.after{opacity:0}.front,.side,.reveal{transition:opacity .4s}.parado .front,.saludo .reveal,.ayer .after{opacity:1}.parado .side,.saludo .hide{opacity:0}.arm{transform-origin:67px 67px;transition:transform .35s}.saludo .arm{animation:a21wave .36s ease-in-out infinite alternate}.saludo .drop{transform:translate(24px,45px) rotate(12deg);opacity:0;transition:transform .65s,opacity .8s}.saludo .run{transform:translateX(26px);transition:transform 2.2s ease-out}.saludo .star{animation:a21star 2s ease-out infinite}.saludo .hop{animation:a21hop .55s ease-out 1}.saludo .wink{animation:a21blink 1.6s ease infinite}.saludo .leaf{transform:rotate(-18deg);transform-origin:58px 90px;transition:transform .6s}@keyframes a21step{from{transform:rotate(-15deg)}to{transform:rotate(15deg)}}@keyframes a21bob{50%{transform:translateY(1.7px)}}@keyframes a21wave{from{transform:rotate(-64deg)}to{transform:rotate(-88deg)}}@keyframes a21star{0%{opacity:0;transform:translate(-8px,-4px)}35%{opacity:1}95%,100%{opacity:0;transform:translate(22px,12px)}}@keyframes a21hop{40%{transform:translateY(-8px)}}@keyframes a21blink{50%{opacity:.45}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <g class="" transform="translate(1 4) scale(.93)">
+        <ellipse cx="53" cy="112" rx="24" ry="1.25" fill="#45404c" opacity=".19"/>
+        <g class="leg back" >
+          <path d="M44 85l-2 17" fill="none" stroke="url(#purple)" stroke-width="10" />
+          <path d="M37 99q5 2 11 0l1 7 6 3q2 2 0 4h-19z" fill="url(#boot)"  />
+          <path d="M40 104h5" fill="none" stroke="#81848a" stroke-width="1.2" />
+        </g>
+        <g class="leg" >
+          <path d="M59 85l-2 17" fill="none" stroke="url(#purple)" stroke-width="10" />
+          <path d="M52 99q5 2 11 0l1 7 6 3q2 2 0 4h-19z" fill="url(#boot)"  />
+          <path d="M55 104h5" fill="none" stroke="#81848a" stroke-width="1.2" />
+        </g>
+        <g class="body" >
+          <path d="M42 60q-12 2-21 34l18 1z" fill="url(#purple)"  />
+          <path d="M43 58q-13 8-16 33 17 10 52 3 2-23-14-35z" fill="url(#purple)"  />
+          <path d="M43 58q-13 8-16 33 17 10 52 3 2-23-14-35z" fill="url(#felt)"  />
+          <rect x="42" y="73" width="28" height="15" rx="2" fill="url(#gold)"/>
+          
+          <g class="head" >
+            <ellipse cx="56" cy="44" rx="17" ry="18" fill="url(#skin)" />
+            <path d="M39 45q5 7 12 6 12 5 23-5 1 15-17 23-17-7-18-24z" fill="url(#ivory)"  />
+            <g class="side" >
+              <ellipse cx="65" cy="41" rx="2" ry="2.4" fill="#26313e" />
+              <ellipse cx="65.55" cy="40.3" rx="0.6" ry="0.7" fill="#fff" />
+              <ellipse cx="72" cy="46" rx="5" ry="3.8" fill="url(#skin)" />
+            </g>
+            <g class="front" >
+              <ellipse cx="50" cy="41" rx="2" ry="2.4" fill="#26313e" />
+              <ellipse cx="50.55" cy="40.3" rx="0.6" ry="0.7" fill="#fff" />
+              <ellipse cx="62" cy="41" rx="2" ry="2.4" fill="#26313e" />
+              <ellipse cx="62.55" cy="40.3" rx="0.6" ry="0.7" fill="#fff" />
+              <ellipse cx="57" cy="46" rx="4" ry="3.5" fill="url(#skin)" />
+              <path d="M51 53q6 4 11-1" fill="none" stroke="#26313e" stroke-width="1.3" />
+            </g>
+            <path d="M39 32l-2-14 9 6 7-12 8 12 10-10 2 17z" fill="url(#gold)"  />
+            <rect x="39" y="29" width="34" height="4" rx="2" fill="url(#gold)"/>
+            <ellipse cx="55" cy="27" rx="2.5" ry="2.5" fill="url(#purple)" />
+          </g>
+          <g class="arm" >
+            <path d="M67 67l7 10 6-2" fill="none" stroke="url(#purple)" stroke-width="8" />
+            <ellipse cx="82" cy="74" rx="4.7" ry="3.7" fill="url(#skin)" />
+          </g>
+        </g>
+      </g>
+      <g class="" transform="translate(44 4) scale(.93)">
+        <ellipse cx="53" cy="112" rx="24" ry="1.25" fill="#45404c" opacity=".19"/>
+        <g class="leg back" >
+          <path d="M44 85l-2 17" fill="none" stroke="url(#jade)" stroke-width="10" />
+          <path d="M37 99q5 2 11 0l1 7 6 3q2 2 0 4h-19z" fill="url(#boot)"  />
+          <path d="M40 104h5" fill="none" stroke="#81848a" stroke-width="1.2" />
+        </g>
+        <g class="leg" >
+          <path d="M59 85l-2 17" fill="none" stroke="url(#jade)" stroke-width="10" />
+          <path d="M52 99q5 2 11 0l1 7 6 3q2 2 0 4h-19z" fill="url(#boot)"  />
+          <path d="M55 104h5" fill="none" stroke="#81848a" stroke-width="1.2" />
+        </g>
+        <g class="body" >
+          <path d="M42 60q-12 2-21 34l18 1z" fill="url(#jade)"  />
+          <path d="M43 58q-13 8-16 33 17 10 52 3 2-23-14-35z" fill="url(#jade)"  />
+          <path d="M43 58q-13 8-16 33 17 10 52 3 2-23-14-35z" fill="url(#felt)"  />
+          <path d="M44 77q11-7 22-1l-4 9q-8 6-14-1z" fill="url(#gold)"  />
+          <path d="M45 75l9-13 13 13" fill="none" stroke="url(#gold)" stroke-width="1.3" />
+          <path d="M52 67q-5-4 1-7t-1-6" fill="none" stroke="#ded6bd" stroke-width="1.8" />
+          
+          <g class="head" >
+            <ellipse cx="56" cy="44" rx="17" ry="18" fill="#dca477" />
+            <path d="M39 45q5 7 12 6 12 5 23-5 1 15-17 23-17-7-18-24z" fill="url(#ivory)"  />
+            <g class="side" >
+              <ellipse cx="65" cy="41" rx="2" ry="2.4" fill="#26313e" />
+              <ellipse cx="65.55" cy="40.3" rx="0.6" ry="0.7" fill="#fff" />
+              <ellipse cx="72" cy="46" rx="5" ry="3.8" fill="#dca477" />
+            </g>
+            <g class="front" >
+              <ellipse cx="50" cy="41" rx="2" ry="2.4" fill="#26313e" />
+              <ellipse cx="50.55" cy="40.3" rx="0.6" ry="0.7" fill="#fff" />
+              <ellipse cx="62" cy="41" rx="2" ry="2.4" fill="#26313e" />
+              <ellipse cx="62.55" cy="40.3" rx="0.6" ry="0.7" fill="#fff" />
+              <ellipse cx="57" cy="46" rx="4" ry="3.5" fill="#dca477" />
+              <path d="M51 53q6 4 11-1" fill="none" stroke="#26313e" stroke-width="1.3" />
+            </g>
+            <path d="M39 32l-2-14 9 6 7-12 8 12 10-10 2 17z" fill="url(#gold)"  />
+            <rect x="39" y="29" width="34" height="4" rx="2" fill="url(#gold)"/>
+            <ellipse cx="55" cy="27" rx="2.5" ry="2.5" fill="url(#purple)" />
+          </g>
+          <g class="arm" >
+            <path d="M67 67l7 10 6-2" fill="none" stroke="url(#jade)" stroke-width="8" />
+            <ellipse cx="82" cy="74" rx="4.7" ry="3.7" fill="#dca477" />
+          </g>
+        </g>
+      </g>
+      <g class="" transform="translate(89 5) scale(.93)">
+        <ellipse cx="53" cy="112" rx="24" ry="1.25" fill="#45404c" opacity=".19"/>
+        <g class="leg back" >
+          <path d="M44 85l-2 17" fill="none" stroke="url(#blue)" stroke-width="10" />
+          <path d="M37 99q5 2 11 0l1 7 6 3q2 2 0 4h-19z" fill="url(#boot)"  />
+          <path d="M40 104h5" fill="none" stroke="#81848a" stroke-width="1.2" />
+        </g>
+        <g class="leg" >
+          <path d="M59 85l-2 17" fill="none" stroke="url(#blue)" stroke-width="10" />
+          <path d="M52 99q5 2 11 0l1 7 6 3q2 2 0 4h-19z" fill="url(#boot)"  />
+          <path d="M55 104h5" fill="none" stroke="#81848a" stroke-width="1.2" />
+        </g>
+        <g class="body" >
+          <path d="M42 60q-12 2-21 34l18 1z" fill="url(#blue)"  />
+          <path d="M43 58q-13 8-16 33 17 10 52 3 2-23-14-35z" fill="url(#blue)"  />
+          <path d="M43 58q-13 8-16 33 17 10 52 3 2-23-14-35z" fill="url(#felt)"  />
+          <path d="M49 73h12l-1 5q8 6 6 11-2 4-12 4-11 0-11-6 0-4 7-10z" fill="url(#jade)"  />
+          <rect x="49" y="70" width="12" height="6" rx="2" fill="url(#gold)"/>
+          
+          <g class="after" >
+            <g class="" transform="translate(3 47) scale(.39)">
+              <path d="M43 16l14-4 9 7 11 2-5 15 14 19-9 5-12-10 3 25-12 2-4-18-5 19-13-3 7-29-12 7-7-8 19-16z" fill="url(#ivory)" stroke="#8e8992" stroke-width="1.5" />
+              <ellipse cx="50" cy="23" rx="2" ry="2.4" fill="#26313e" />
+              <ellipse cx="50.55" cy="22.3" rx="0.6" ry="0.7" fill="#fff" />
+              <ellipse cx="60" cy="22" rx="2" ry="2.4" fill="#26313e" />
+              <ellipse cx="60.55" cy="21.3" rx="0.6" ry="0.7" fill="#fff" />
+              
+            </g>
+          </g>
+          <g class="head" >
+            <ellipse cx="56" cy="44" rx="17" ry="18" fill="#94674e" />
+            <g class="side" >
+              <ellipse cx="65" cy="41" rx="2" ry="2.4" fill="#26313e" />
+              <ellipse cx="65.55" cy="40.3" rx="0.6" ry="0.7" fill="#fff" />
+              <ellipse cx="72" cy="46" rx="5" ry="3.8" fill="#94674e" />
+            </g>
+            <g class="front" >
+              <ellipse cx="50" cy="41" rx="2" ry="2.4" fill="#26313e" />
+              <ellipse cx="50.55" cy="40.3" rx="0.6" ry="0.7" fill="#fff" />
+              <ellipse cx="62" cy="41" rx="2" ry="2.4" fill="#26313e" />
+              <ellipse cx="62.55" cy="40.3" rx="0.6" ry="0.7" fill="#fff" />
+              <ellipse cx="57" cy="46" rx="4" ry="3.5" fill="#94674e" />
+              <path d="M51 53q6 4 11-1" fill="none" stroke="#26313e" stroke-width="1.3" />
+            </g>
+            <path d="M39 32l-2-14 9 6 7-12 8 12 10-10 2 17z" fill="url(#gold)"  />
+            <rect x="39" y="29" width="34" height="4" rx="2" fill="url(#gold)"/>
+            <ellipse cx="55" cy="27" rx="2.5" ry="2.5" fill="url(#purple)" />
+          </g>
+          <g class="arm" >
+            <path d="M67 67l7 10 6-2" fill="none" stroke="url(#blue)" stroke-width="8" />
+            <ellipse cx="82" cy="74" rx="4.7" ry="3.7" fill="#94674e" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg class="actor papel" data-lado="derecha" viewBox="0 22 100 79">
+    <style>.leg{transform-origin:53px 88px;animation:a21step .52s ease-in-out infinite alternate}.back{animation-direction:alternate-reverse}.body{animation:a21bob .52s ease-in-out infinite}.parado .leg,.parado .body{animation:none}.head{transform-origin:54px 58px;transition:transform .45s}.parado .head{transform:translateX(-1px) rotate(-4deg)}.front,.reveal,.after{opacity:0}.front,.side,.reveal{transition:opacity .4s}.parado .front,.saludo .reveal,.ayer .after{opacity:1}.parado .side,.saludo .hide{opacity:0}.arm{transform-origin:67px 67px;transition:transform .35s}.saludo .arm{animation:a21wave .36s ease-in-out infinite alternate}.saludo .drop{transform:translate(24px,45px) rotate(12deg);opacity:0;transition:transform .65s,opacity .8s}.saludo .run{transform:translateX(26px);transition:transform 2.2s ease-out}.saludo .star{animation:a21star 2s ease-out infinite}.saludo .hop{animation:a21hop .55s ease-out 1}.saludo .wink{animation:a21blink 1.6s ease infinite}.saludo .leaf{transform:rotate(-18deg);transform-origin:58px 90px;transition:transform .6s}@keyframes a21step{from{transform:rotate(-15deg)}to{transform:rotate(15deg)}}@keyframes a21bob{50%{transform:translateY(1.7px)}}@keyframes a21wave{from{transform:rotate(-64deg)}to{transform:rotate(-88deg)}}@keyframes a21star{0%{opacity:0;transform:translate(-8px,-4px)}35%{opacity:1}95%,100%{opacity:0;transform:translate(22px,12px)}}@keyframes a21hop{40%{transform:translateY(-8px)}}@keyframes a21blink{50%{opacity:.45}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
+    <g transform="translate(0 22)">
+      <g class="body" >
+        <path d="M43 16l14-4 9 7 11 2-5 15 14 19-9 5-12-10 3 25-12 2-4-18-5 19-13-3 7-29-12 7-7-8 19-16z" fill="#fff6df" stroke="#8e8992" stroke-width="1.5" />
+        <ellipse cx="50" cy="23" rx="2" ry="2.4" fill="#26313e" />
+        <ellipse cx="50.55" cy="22.3" rx="0.6" ry="0.7" fill="#fff" />
+        <ellipse cx="60" cy="22" rx="2" ry="2.4" fill="#26313e" />
+        <ellipse cx="60.55" cy="21.3" rx="0.6" ry="0.7" fill="#fff" />
+        
+      </g>
+      <g class="arm" >
+        <path d="M74 47l8 6 5-7" fill="none" stroke="#a19784" stroke-width="4" />
+      </g>
+    </g>
+  </svg>
+</svg>
+
+

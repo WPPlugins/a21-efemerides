@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg"><svg class="actor" data-lado="izquierda" viewBox="0 0 128 140">
+<defs>
+<linearGradient id="coat"><stop stop-color="#819eb7"/><stop offset=".48" stop-color="#f7fcff"/><stop offset="1" stop-color="#819eb7"/></linearGradient>
+<radialGradient id="skin" cx=".62" cy=".29" r=".75"><stop stop-color="#ffdbb3"/><stop offset="1" stop-color="#e39970"/></radialGradient>
+<linearGradient id="hair" x2=".8" y2="1"><stop stop-color="#9a4427"/><stop offset=".55" stop-color="#9a4427" stop-opacity=".85"/><stop offset="1" stop-color="#9a4427"/></linearGradient>
+</defs>
+<style>
+.paso{transform-origin:64px 100px;animation:paso .96s linear infinite}.atras{animation-delay:-.48s}
+@keyframes paso{0%,100%{transform:rotate(-22deg)}25%{transform:translateY(2px)}50%{transform:rotate(22deg)}75%{transform:translateY(-5px)}}
+.camina,.frente{transition:opacity .2s}.frente,.parado .camina{opacity:0}.parado .frente{opacity:1}
+.parado .paso{animation:none}.saludo .cartel{transform:translateY(-3px)}.cartel{transition:transform .35s}
+@media(prefers-reduced-motion:reduce){.actor *{animation:none!important;transition:none!important}}
+</style>
+<ellipse cx="64" cy="137" rx="29" ry="2" fill="#202539" opacity=".23"/>
+<g class="camina">
+<g class="paso atras"><path d="M57 94h13v37H58z" fill="#182939"/><path d="M57 128h13l9 6q0 4-22 2z" fill="#422e2e"/></g>
+<g class="paso"><path d="M56 94h13l-1 36H55z" fill="#354a69"/><path d="M55 128h13l10 6q0 4-23 2z" fill="#744836"/></g>
+<path d="M54 49Q77 43 79 66L83 101Q66 108 43 100L46 63Z" fill="url(#coat)" stroke="#819eb7"/>
+<circle cx="42" cy="17" r="13" fill="url(#hair)"/>
+ <path d="M46 64Q23 3 65 3Q89 4 87 28L70 61Z" fill="url(#hair)"/>
+ <path d="M55 21Q78 2 85 25l1 7 5 5-6 2q-1 16-21 11L54 38Z" fill="url(#skin)"/>
+ <path d="M43 32Q39 6 63 3Q85 0 88 23L73 15Q69 28 56 33L52 48Z" fill="url(#hair)"/>
+ <path d="M58 29l16 2" stroke="#333445" stroke-width="2"/><rect x="74" y="26" width="14" height="10" rx="4" stroke="#273647" stroke-width="2" fill="none"/>
+ <circle cx="82" cy="31" r="2" fill="#292638"/><circle cx="57" cy="34" r="5" fill="url(#skin)"/><circle cx="57" cy="39" r="2" fill="#ffcf77"/>
+ <path d="M76 42q5 4 9 0" stroke="#9c4842" fill="none" stroke-width="1.7"/>
+<path d="M74 63L101 77" stroke="#819eb7" stroke-width="13" stroke-linecap="round"/>
+<circle cx="103" cy="76" r="6" fill="url(#skin)"/>
+<rect x="78" y="59" width="23" height="41" rx="3" fill="#223f42" stroke="#af7942" stroke-width="4"/>
+<path d="M53 62L59 83L77 80" fill="none" stroke="#819eb7" stroke-width="15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50 61L57 80L75 78" fill="none" stroke="#f7fcff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="79" cy="80" rx="7" ry="6" fill="url(#skin)"/>
+</g>
+<g class="frente">
+<path d="M45 99L49 131H60L64 106L69 131H80L83 97Z" fill="#334963"/>
+<path d="M48 128h12v8H39Q38 132 48 128M69 128H80Q94 137 84 136H68Z" fill="#553735"/>
+<path d="M40 104L44 59Q64 41 84 59L88 104Z" fill="url(#coat)" stroke="#819eb7"/>
+<path d="M53 50L64 65L74 50Z" fill="#f3c878"/>
+<circle cx="48" cy="13" r="12" fill="url(#hair)"/>
+ <path d="M39 54Q31 3 62 3Q95 1 88 54Z" fill="url(#hair)"/>
+ <ellipse cx="64" cy="30" rx="21" ry="22" fill="url(#skin)"/>
+ <path d="M42 29Q39 0 64 3q23 0 22 26-11-3-18-17-7 11-26 17" fill="url(#hair)"/>
+ <g fill="none" stroke="#283549" stroke-width="2"><rect x="44" y="26" width="17" height="11" rx="5"/><rect x="67" y="26" width="17" height="11" rx="5"/><path d="M61 30h6"/></g>
+ <g fill="#382537"><circle cx="54" cy="31" r="2"/><circle cx="74" cy="31" r="2"/></g>
+ <path d="M57 41q7 9 14 0Z" fill="#fffdf5" stroke="#9e4b46" stroke-width="1.5"/>
+<path d="M46 61Q26 67 31 85M82 61Q102 67 97 85" fill="none" stroke="#819eb7" stroke-width="13" stroke-linecap="round"/>
+<g class="cartel"><rect x="30" y="61" width="68" height="39" rx="4" fill="#1e3d3c" stroke="#bb8045" stroke-width="4"/>
+<g fill="none" stroke="#baf4e1" stroke-width="1.5"><ellipse cx="64" cy="80" rx="18" ry="6" transform="rotate(0 64 80)"/><ellipse cx="64" cy="80" rx="18" ry="6" transform="rotate(60 64 80)"/><ellipse cx="64" cy="80" rx="18" ry="6" transform="rotate(120 64 80)"/></g><circle cx="64" cy="80" r="3" fill="#ffcd84"/>
+<g fill="url(#skin)" stroke="#e39970" stroke-width=".8"><rect x="25" y="77" width="13" height="15" rx="6"/><rect x="90" y="77" width="13" height="15" rx="6"/></g>
+<path d="M30 82h7m-7 4h7m54-4h7m-7 4h7" stroke="#e39970" opacity=".8" stroke-linecap="round"/>
+</g></g></svg></svg>

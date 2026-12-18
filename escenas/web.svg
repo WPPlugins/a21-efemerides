@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <svg class="actor ancha" data-lado="derecha" viewBox="-2 21 131 74">
+    <defs>
+      <linearGradient id="gold" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#ab8040"/>
+        <stop offset="0.3333333333333333" stop-color="#ffe3a0"/>
+        <stop offset="0.6666666666666666" stop-color="#e8b75b"/>
+        <stop offset="1" stop-color="#ac8149"/>
+      </linearGradient>
+      <linearGradient id="jade" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#244951"/>
+        <stop offset="0.5" stop-color="#67ac9b"/>
+        <stop offset="1" stop-color="#355568"/>
+      </linearGradient>
+      <linearGradient id="steel" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#3e5261"/>
+        <stop offset="0.3333333333333333" stop-color="#acc9ce"/>
+        <stop offset="0.6666666666666666" stop-color="#69858e"/>
+        <stop offset="1" stop-color="#394653"/>
+      </linearGradient>
+      <linearGradient id="blue" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#23618b"/>
+        <stop offset="0.5" stop-color="#7bbad2"/>
+        <stop offset="1" stop-color="#305d83"/>
+      </linearGradient>
+      <linearGradient id="boot" x1="0" x2=".85" y1="0" y2=".8">
+        <stop offset="0" stop-color="#696677"/>
+        <stop offset="0.5" stop-color="#383838"/>
+        <stop offset="1" stop-color="#252537"/>
+      </linearGradient>
+    </defs>
+    <style>.leg{transform-origin:53px 88px;animation:a21step .52s ease-in-out infinite alternate}.back{animation-direction:alternate-reverse}.body{animation:a21bob .52s ease-in-out infinite}.parado .leg,.parado .body{animation:none}.head{transform-origin:54px 58px;transition:transform .45s}.parado .head{transform:translateX(-1px) rotate(-4deg)}.front,.reveal,.after{opacity:0}.front,.side,.reveal{transition:opacity .4s}.parado .front,.saludo .reveal,.ayer .after{opacity:1}.parado .side,.saludo .hide{opacity:0}.arm{transform-origin:67px 67px;transition:transform .35s}.saludo .arm{animation:a21wave .36s ease-in-out infinite alternate}.saludo .drop{transform:translate(24px,45px) rotate(12deg);opacity:0;transition:transform .65s,opacity .8s}.saludo .run{transform:translateX(26px);transition:transform 2.2s ease-out}.saludo .star{animation:a21star 2s ease-out infinite}.saludo .hop{animation:a21hop .55s ease-out 1}.saludo .wink{animation:a21blink 1.6s ease infinite}.saludo .leaf{transform:rotate(-18deg);transform-origin:58px 90px;transition:transform .6s}@keyframes a21step{from{transform:rotate(-15deg)}to{transform:rotate(15deg)}}@keyframes a21bob{50%{transform:translateY(1.7px)}}@keyframes a21wave{from{transform:rotate(-64deg)}to{transform:rotate(-88deg)}}@keyframes a21star{0%{opacity:0;transform:translate(-8px,-4px)}35%{opacity:1}95%,100%{opacity:0;transform:translate(22px,12px)}}@keyframes a21hop{40%{transform:translateY(-8px)}}@keyframes a21blink{50%{opacity:.45}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}} .saludo .packet{animation:packet 1.4s ease-in-out infinite alternate}@keyframes packet{from{transform:translateX(-11px)}to{transform:translateX(12px)}}</style>
+    <g stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="61" cy="94" rx="58" ry="1.3" fill="#45404c" opacity=".25"></ellipse><path d="M47 86q8 11 22 3t19-2" fill="none" stroke="#26313e" stroke-width="2.2"></path><g transform="translate(0 40)"><path d="M6 3h47l7 6v32l-7 6H5l-4-4V9z" fill="#e4decb" stroke="#545866" stroke-width="1.3"></path><path d="M53 4l6 6v31l-6 4z" fill="#abb3ae" stroke="none" stroke-width="1"></path><rect x="5" y="8" width="47" height="30" rx="4" fill="#545d60"></rect><rect x="8" y="10" width="40" height="25" rx="4" fill="#213d3d"></rect><path d="M10 13q17-4 34 0" fill="none" stroke="#638a7c" stroke-width="1.3"></path><text data-monitor="" x="28" y="28" text-anchor="middle" font-family="monospace" font-weight="750" font-size="14.5" fill="#b4eedb">andy</text><ellipse cx="47" cy="42" rx="1.6" ry="1.6" fill="#82bfa0"></ellipse><path d="M9 42h17" fill="none" stroke="#a2a19a" stroke-width="1.3"></path><rect x="12" y="46" width="32" height="4" rx="1" fill="#707a79"></rect><path d="M8 50h43l4 4H4z" fill="#e3ded2" stroke="#7c817e" stroke-width="1"></path></g><g transform="translate(66 40)"><path d="M6 3h47l7 6v32l-7 6H5l-4-4V9z" fill="#d1d8cc" stroke="#545866" stroke-width="1.3"></path><path d="M53 4l6 6v31l-6 4z" fill="#abb3ae" stroke="none" stroke-width="1"></path><rect x="5" y="8" width="47" height="30" rx="4" fill="#545d60"></rect><rect x="8" y="10" width="40" height="25" rx="4" fill="#213d3d"></rect><path d="M10 13q17-4 34 0" fill="none" stroke="#638a7c" stroke-width="1.3"></path><text data-monitor="" x="28" y="28" text-anchor="middle" font-family="monospace" font-weight="750" font-size="14.5" fill="#b4eedb">21</text><ellipse cx="47" cy="42" rx="1.6" ry="1.6" fill="#82bfa0"></ellipse><path d="M9 42h17" fill="none" stroke="#a2a19a" stroke-width="1.3"></path><rect x="12" y="46" width="32" height="4" rx="1" fill="#707a79"></rect><path d="M8 50h43l4 4H4z" fill="#e3ded2" stroke="#7c817e" stroke-width="1"></path></g><g class="reveal packet"><ellipse cx="63" cy="89" rx="2.5" ry="2.5" fill="#fab641"></ellipse></g><g ><rect x="45" y="28" width="37" height="11" rx="3" fill="#26313e"></rect><text x="63.5" y="36" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="750" font-size="8" fill="#fff8e9">WWW</text></g>
+    </g>
+  </svg>
+</svg>
+

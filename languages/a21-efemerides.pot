@@ -1,0 +1,2005 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: A21 Efemérides 2.0.2\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Santa Claus"
+msgstr ""
+
+msgid "Merry Christmas!"
+msgstr ""
+
+msgid "See you next Christmas!"
+msgstr ""
+
+msgid "The Three Kings"
+msgstr ""
+
+msgid "Gold, frankincense… who has the list?"
+msgstr ""
+
+msgid "See you at the next parade!"
+msgstr ""
+
+msgid "The Kings and the prankster"
+msgstr ""
+
+msgid "Holy Innocents’ Day"
+msgstr ""
+
+msgid "Looks like I’m getting coal this year."
+msgstr ""
+
+msgid "Let’s go before he notices!"
+msgstr ""
+
+msgid "Flamenco dancer"
+msgstr ""
+
+msgid "Happy Andalusia Day!"
+msgstr ""
+
+msgid "Clap along, everyone’s dancing today!"
+msgstr ""
+
+msgid "See you soon, darling!"
+msgstr ""
+
+msgid "Carnival drummer"
+msgstr ""
+
+msgid "It’s Carnival!"
+msgstr ""
+
+msgid "If I sing off-key, clear the cache."
+msgstr ""
+
+msgid "Catch you on the next beat!"
+msgstr ""
+
+msgid "Procession drummer"
+msgstr ""
+
+msgid "Holy Week"
+msgstr ""
+
+msgid "A drum roll and we march on."
+msgstr ""
+
+msgid "Until the next drum roll!"
+msgstr ""
+
+msgid "Don Quixote"
+msgstr ""
+
+msgid "World Book Day"
+msgstr ""
+
+msgid "Just one more chapter…"
+msgstr ""
+
+msgid "Until our next adventure!"
+msgstr ""
+
+msgid "Galactic robot"
+msgstr ""
+
+msgid "Star Wars Day"
+msgstr ""
+
+msgid "May the code be with you."
+msgstr ""
+
+msgid "See you in the next galaxy!"
+msgstr ""
+
+msgid "Perseids"
+msgstr ""
+
+msgid "Make a wish before it’s gone!"
+msgstr ""
+
+msgid "Until the next shooting star!"
+msgstr ""
+
+msgid "Lyrids"
+msgstr ""
+
+msgid "That wasn’t a satellite either."
+msgstr ""
+
+msgid "See you under the stars!"
+msgstr ""
+
+msgid "Orionids"
+msgstr ""
+
+msgid "Orion just lost another spark!"
+msgstr ""
+
+msgid "Until the next clear night!"
+msgstr ""
+
+msgid "Geminids"
+msgstr ""
+
+msgid "I made two wishes. Just in case."
+msgstr ""
+
+msgid "Off to make another wish!"
+msgstr ""
+
+msgid "Coding robot"
+msgstr ""
+
+msgid "Programmers’ Day"
+msgstr ""
+
+msgid "Hello, world!"
+msgstr ""
+
+msgid "See you at the next commit!"
+msgstr ""
+
+msgid "Halloween pumpkin"
+msgstr ""
+
+msgid "Halloween"
+msgstr ""
+
+msgid "Trick or cache?"
+msgstr ""
+
+msgid "Until the next scare!"
+msgstr ""
+
+msgid "Backup"
+msgstr ""
+
+msgid "World Backup Day"
+msgstr ""
+
+msgid "Taking my backup with me!"
+msgstr ""
+
+msgid "Two computers"
+msgstr ""
+
+msgid "Open web anniversary"
+msgstr ""
+
+msgid "Could you send me the link?"
+msgstr ""
+
+msgid "Let’s stay connected!"
+msgstr ""
+
+msgid "WordPress anniversary"
+msgstr ""
+
+msgid "{edad} years of publishing!"
+msgstr ""
+
+msgid "See you in the next post!"
+msgstr ""
+
+msgid "PHP elephant"
+msgstr ""
+
+msgid "PHP anniversary"
+msgstr ""
+
+msgid "It’s always the semicolon."
+msgstr ""
+
+msgid "See you at the next function!"
+msgstr ""
+
+msgid "WooCommerce cart"
+msgstr ""
+
+msgid "WooCommerce anniversary"
+msgstr ""
+
+msgid "My first abandoned cart!"
+msgstr ""
+
+msgid "See you in the shop!"
+msgstr ""
+
+msgid "Robot and Chati"
+msgstr ""
+
+msgid "ChatGPT anniversary"
+msgstr ""
+
+msgid "Hi, Chati. Remember me?"
+msgstr ""
+
+msgid "See you in another chat!"
+msgstr ""
+
+msgid "Typewriter"
+msgstr ""
+
+msgid "Claude anniversary"
+msgstr ""
+
+msgid "Just a moment, I’m looking for the right word."
+msgstr ""
+
+msgid "See you on the next page!"
+msgstr ""
+
+msgid "Gem"
+msgstr ""
+
+msgid "Gemini anniversary"
+msgstr ""
+
+msgid "Twice the sparkle today."
+msgstr ""
+
+msgid "See you next orbit!"
+msgstr ""
+
+msgid "Grok and the astronomer"
+msgstr ""
+
+msgid "Grok anniversary"
+msgstr ""
+
+msgid "Did you wish for a star or an update?"
+msgstr ""
+
+msgid "Over and out!"
+msgstr ""
+
+msgid "Presenter"
+msgstr ""
+
+msgid "The first iPhone"
+msgstr ""
+
+msgid "Apple unveils the iPhone."
+msgstr ""
+
+msgid "Until the next fun fact!"
+msgstr ""
+
+msgid "World Logic Day"
+msgstr ""
+
+msgid "True or false? Today we celebrate the art of reasoning."
+msgstr ""
+
+msgid "Wikipedia and Drupal"
+msgstr ""
+
+msgid "Born on the very same day of the same year!"
+msgstr ""
+
+msgid "Data Protection Day"
+msgstr ""
+
+msgid "Your data deserves a little privacy too."
+msgstr ""
+
+msgid "Safer Internet Day"
+msgstr ""
+
+msgid "Check where that link goes before you click."
+msgstr ""
+
+msgid "Women and Girls in Science"
+msgstr ""
+
+msgid "The next big question could be yours."
+msgstr ""
+
+msgid "World Engineering Day"
+msgstr ""
+
+msgid "A good question can lead to a great invention."
+msgstr ""
+
+msgid "The Web proposal"
+msgstr ""
+
+msgid "Tim Berners-Lee proposes connecting documents with links."
+msgstr ""
+
+msgid "Digital Learning Day"
+msgstr ""
+
+msgid "What did you learn online today?"
+msgstr ""
+
+msgid "World Water Day"
+msgstr ""
+
+msgid "From cloud to tap, every drop has a story."
+msgstr ""
+
+msgid "World Meteorological Day"
+msgstr ""
+
+msgid "Forecasts need good data too."
+msgstr ""
+
+msgid "The first Git commit"
+msgstr ""
+
+msgid "Linus Torvalds saves the project’s first change."
+msgstr ""
+
+msgid "First human spaceflight"
+msgstr ""
+
+msgid "Yuri Gagarin orbits Earth."
+msgstr ""
+
+msgid "Human Genome Project"
+msgstr ""
+
+msgid "Scientists announce the completion of the project."
+msgstr ""
+
+msgid "International Day of Light"
+msgstr ""
+
+msgid "Optical fibre brings light to your connection."
+msgstr ""
+
+msgid "World Telecommunication Day"
+msgstr ""
+
+msgid "Which two places did you connect today?"
+msgstr ""
+
+msgid "Global Accessibility Awareness Day"
+msgstr ""
+
+msgid "Try using your website with just a keyboard."
+msgstr ""
+
+msgid "World Environment Day"
+msgstr ""
+
+msgid "Our planet needs maintenance too."
+msgstr ""
+
+msgid "First woman in space"
+msgstr ""
+
+msgid "Valentina Tereshkova takes off aboard Vostok 6."
+msgstr ""
+
+msgid "Alan Turing’s birthday"
+msgstr ""
+
+msgid "A life that changed the history of computing."
+msgstr ""
+
+msgid "Linux announced"
+msgstr ""
+
+msgid "Torvalds introduces his project in a newsgroup."
+msgstr ""
+
+msgid "Google Chrome"
+msgstr ""
+
+msgid "The first public browser beta is released."
+msgstr ""
+
+msgid "Google incorporated"
+msgstr ""
+
+msgid "The search engine now has a company."
+msgstr ""
+
+msgid "A bug with wings"
+msgstr ""
+
+msgid "A moth ended up in the Harvard Mark II logbook."
+msgstr ""
+
+msgid "World Ozone Day"
+msgstr ""
+
+msgid "A thin layer with a huge job."
+msgstr ""
+
+msgid "NASA begins operations"
+msgstr ""
+
+msgid "The space agency’s first day at work."
+msgstr ""
+
+msgid "The discovery of X-rays"
+msgstr ""
+
+msgid "Röntgen discovers a new way to look inside."
+msgstr ""
+
+msgid "Firefox 1.0"
+msgstr ""
+
+msgid "The fox makes its first stable release."
+msgstr ""
+
+msgid "World Science Day"
+msgstr ""
+
+msgid "A good question is half an experiment."
+msgstr ""
+
+msgid "Windows 1.0"
+msgstr ""
+
+msgid "Microsoft opens its first Windows."
+msgstr ""
+
+msgid "On the Origin of Species"
+msgstr ""
+
+msgid "The first edition of Darwin’s book is published."
+msgstr ""
+
+msgid "The first SMS"
+msgstr ""
+
+msgid "It read “Merry Christmas”."
+msgstr ""
+
+msgid "GitHub opens its doors"
+msgstr ""
+
+msgid "Code finds a home for teamwork."
+msgstr ""
+
+msgid "The first .com domain"
+msgstr ""
+
+msgid "It was called symbolics.com."
+msgstr ""
+
+msgid "The Ethernet proposal"
+msgstr ""
+
+msgid "A memo describes how to link computers in a network."
+msgstr ""
+
+msgid "World IPv6 Launch"
+msgstr ""
+
+msgid "The Internet expands its address space."
+msgstr ""
+
+msgid "The App Store"
+msgstr ""
+
+msgid "Opening day brings 500 apps."
+msgstr ""
+
+msgid "jQuery 1.0"
+msgstr ""
+
+msgid "Fewer lines to put the web in motion."
+msgstr ""
+
+msgid "CSS2 becomes a standard"
+msgstr ""
+
+msgid "This chalkboard comes with a style sheet."
+msgstr ""
+
+msgid "PDF launches"
+msgstr ""
+
+msgid "Acrobat and PDF arrive to help us share documents."
+msgstr ""
+
+msgid "The first ARPANET message"
+msgstr ""
+
+msgid "They meant to type LOGIN. They only got as far as LO."
+msgstr ""
+
+msgid "The first bitcoin transfer"
+msgstr ""
+
+msgid "Satoshi sends 10 bitcoins to Hal Finney."
+msgstr ""
+
+msgid "Ethereum goes live"
+msgstr ""
+
+msgid "Frontier brings the network online."
+msgstr ""
+
+msgid "First Let’s Encrypt certificate"
+msgstr ""
+
+msgid "A website gets the initiative’s first certificate."
+msgstr ""
+
+msgid "Joomla! 1.0"
+msgstr ""
+
+msgid "The content management system makes its public debut."
+msgstr ""
+
+msgid "Instagram"
+msgstr ""
+
+msgid "Shall we take a group photo?"
+msgstr ""
+
+msgid "The Morris worm"
+msgstr ""
+
+msgid "A program spreads across the Internet in 1988."
+msgstr ""
+
+msgid "AES becomes a standard"
+msgstr ""
+
+msgid "An anniversary to celebrate in code."
+msgstr ""
+
+msgid "Facebook"
+msgstr ""
+
+msgid "The social network launches at Harvard."
+msgstr ""
+
+msgid "The first tweet"
+msgstr ""
+
+msgid "Jack Dorsey posts the first message on Twitter."
+msgstr ""
+
+msgid "LinkedIn"
+msgstr ""
+
+msgid "The professional network opens its doors."
+msgstr ""
+
+msgid "Thanks for stopping by!"
+msgstr ""
+
+msgid "The Geminids! Those lights come from Phaethon, not my sleigh."
+msgstr ""
+
+msgid "Could not read the current settings."
+msgstr ""
+
+msgid "Invalid event list."
+msgstr ""
+
+msgid "Invalid messages."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "%1$d illustrated scenes · %2$d events"
+msgstr ""
+
+msgid "Automatic playback"
+msgstr ""
+
+msgid "Appearances per session"
+msgstr ""
+
+msgid "Interval between appearances"
+msgstr ""
+
+msgid "Could not read JSON. Check permissions before changing settings."
+msgstr ""
+
+msgid "%1$d · %2$d days with animations · %3$d days without animations"
+msgstr ""
+
+msgid "Preview only this year"
+msgstr ""
+
+msgid "Preview"
+msgstr ""
+
+msgid "Regular walk"
+msgstr ""
+
+msgid "With Geminids (Dec 13 and 14)"
+msgstr ""
+
+msgid "Holy Innocents’ prank (Dec 28)"
+msgstr ""
+
+msgid "King with paper figure (Dec 29)"
+msgstr ""
+
+msgid "the paper prank figure"
+msgstr ""
+
+msgid "Hi!"
+msgstr ""
+
+msgid "Edit messages"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Event"
+msgstr ""
+
+msgid "Character"
+msgstr ""
+
+msgid "Delete settings on uninstall"
+msgstr ""
+
+msgid "To display the photo on a page, use this shortcode"
+msgstr ""
+
+msgid ""
+"When enabled, deleting the plugin through WordPress removes its settings. "
+"Deactivation always preserves them."
+msgstr ""
+
+msgid "Today"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Greeting"
+msgstr ""
+
+msgid "Farewell"
+msgstr ""
+
+msgid "Geminids greeting"
+msgstr ""
+
+msgid "Left screen"
+msgstr ""
+
+msgid "Right screen"
+msgstr ""
+
+msgid "Edit custom messages"
+msgstr ""
+
+msgid "Restore default"
+msgstr ""
+
+msgid "Custom message"
+msgstr ""
+
+msgid "Default message"
+msgstr ""
+
+msgid ""
+"Saved automatically. Use {edad} for the number of years on anniversaries."
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid ""
+"Animations are disabled for visitors. You can still preview them in the "
+"calendar."
+msgstr ""
+
+msgid "One greeting per session, even across pages and tabs."
+msgstr ""
+
+msgid "Saving…"
+msgstr ""
+
+msgid "Saved"
+msgstr ""
+
+msgid "{on} enabled · {off} disabled"
+msgstr ""
+
+msgid "Interval in minutes"
+msgstr ""
+
+msgid ""
+"Up to {n} appearances per session, at least {m} min apart. Playback waits "
+"until the visitor returns to the tab."
+msgstr ""
+
+msgid "%d year"
+msgid_plural "%d years"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid ""
+"In {year}, {a} days have animations ({pa}) and {b} days have none ({pb})."
+msgstr ""
+
+msgid "Copied"
+msgstr ""
+
+msgid "Use this registration date"
+msgstr ""
+
+msgid "Date unavailable. You can enter it manually."
+msgstr ""
+
+msgid "Saved settings"
+msgstr ""
+
+msgid "Disabled events"
+msgstr ""
+
+msgid "Custom fields"
+msgstr ""
+
+msgid "Preview unavailable."
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "No direct matches"
+msgstr ""
+
+msgid "Look up registration date"
+msgstr ""
+
+msgid "Try here"
+msgstr ""
+
+msgid "Homepage ↗"
+msgstr ""
+
+msgid "Anniversary"
+msgstr ""
+
+msgid ""
+"Surprise visitors with animated characters and custom greetings on special "
+"dates. Bring your site to life and support seasonal marketing campaigns."
+msgstr ""
+
+msgid "Keep open"
+msgstr ""
+
+msgid "Resume"
+msgstr ""
+
+msgid "Domain anniversary"
+msgstr ""
+
+msgid "Button text (optional)"
+msgstr ""
+
+msgid "Link (https:// or /path/)"
+msgstr ""
+
+msgid "Delete event"
+msgstr ""
+
+msgid "Delete this event and its messages?"
+msgstr ""
+
+msgid "Edit dates and name"
+msgstr ""
+
+msgid "Overlapping dates. Custom events take priority in creation order."
+msgstr ""
+
+msgid "Enter a valid day and month."
+msgstr ""
+
+msgid "Enter a valid HTTP(S) URL or a path starting with /."
+msgstr ""
+
+msgid "Play animation"
+msgstr ""
+
+msgid "year"
+msgstr ""
+
+msgid "years"
+msgstr ""
+
+msgid ""
+"Cached pages switch scenes for up to 31 days. Clear page caches after edits "
+"or updates."
+msgstr ""
+
+msgid "+ Add event"
+msgstr ""
+
+msgid "Annual dates or ranges. Your events take priority, oldest first."
+msgstr ""
+
+msgid "Event name"
+msgstr ""
+
+msgid "Start (day/month)"
+msgstr ""
+
+msgid "End (optional)"
+msgstr ""
+
+msgid "Origin year (optional)"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Playback"
+msgstr ""
+
+msgid "Calendar"
+msgstr ""
+
+msgid "Custom dates"
+msgstr ""
+
+msgid "Marketing"
+msgstr ""
+
+msgid "Scientist"
+msgstr ""
+
+msgid "Developer"
+msgstr ""
+
+msgid "Robot presenter"
+msgstr ""
+
+msgid "Retry"
+msgstr ""
+
+msgid "{n} of {total} rows"
+msgstr ""
+
+msgid "Show all periods"
+msgstr ""
+
+msgid "Collapse dates"
+msgstr ""
+
+msgid "Changes not confirmed. Your draft is still here."
+msgstr ""
+
+msgid "Approximate annual activity. Peak dates vary."
+msgstr ""
+
+msgid "No matches. Try another filter."
+msgstr ""
+
+msgid "Enter 1 to 100 post or page IDs, separated by commas."
+msgstr ""
+
+msgid "Visibility"
+msgstr ""
+
+msgid "Events and campaigns calendar"
+msgstr ""
+
+msgid "Where to show the animations"
+msgstr ""
+
+msgid "Entire site"
+msgstr ""
+
+msgid "Homepage"
+msgstr ""
+
+msgid "Blog and posts"
+msgstr ""
+
+msgid "WooCommerce shop"
+msgstr ""
+
+msgid "Only selected IDs"
+msgstr ""
+
+msgid "Exclude selected IDs"
+msgstr ""
+
+msgid "Page or post IDs"
+msgstr ""
+
+msgid "The checkout page stays excluded. Shop requires WooCommerce."
+msgstr ""
+
+msgid "All months"
+msgstr ""
+
+msgid "All topics"
+msgstr ""
+
+msgid "Technology"
+msgstr ""
+
+msgid "Science"
+msgstr ""
+
+msgid "Astronomy"
+msgstr ""
+
+msgid "Celebrations"
+msgstr ""
+
+msgid "Own dates"
+msgstr ""
+
+msgid "All statuses"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Customized"
+msgstr ""
+
+msgid "With button"
+msgstr ""
+
+msgid "Clear filters"
+msgstr ""
+
+msgid "Apply"
+msgstr ""
+
+msgid "Undo"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "Month"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Topic"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Annual dates"
+msgstr ""
+
+msgid "Default dates"
+msgstr ""
+
+msgid "Restore dates"
+msgstr ""
+
+msgid "Apply dates"
+msgstr ""
+
+msgid ""
+"Leave the end blank for one day. An earlier end continues into the next "
+"year."
+msgstr ""
+
+msgid "Overlaps another event. The calendar shows which one will appear."
+msgstr ""
+
+msgid "February 29 only occurs in leap years."
+msgstr ""
+
+msgid ""
+"The prank uses the same switch as the Kings. The paper figure stays the next"
+" day."
+msgstr ""
+
+msgid "Prank"
+msgstr ""
+
+msgid "The day after the prank"
+msgstr ""
+
+msgid "Alarm clock"
+msgstr ""
+
+msgid "The year 2038 problem"
+msgstr ""
+
+msgid "On 19 January 2038 some 32-bit clocks may jump back to 1901."
+msgstr ""
+
+msgid "Time flies!"
+msgstr ""
+
+msgid "World Metrology Day"
+msgstr ""
+
+msgid "My clock is precise. You’re the one who’s late!"
+msgstr ""
+
+msgid "First leap second"
+msgstr ""
+
+msgid "In 1972, 23:59:60 was real. No firmware update required!"
+msgstr ""
+
+msgid "Clocks go forward"
+msgstr ""
+
+msgid "Clocks go back"
+msgstr ""
+
+msgid "Some 32-bit clocks ran out of seconds in 2038."
+msgstr ""
+
+msgid "No time change on this site"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "Walking"
+msgstr ""
+
+msgid "Image unavailable. Try again."
+msgstr ""
+
+msgid "Find uses"
+msgstr ""
+
+msgid ""
+"{action} · {scope}. This changes {n} of {total} switches. Other settings "
+"stay as they are. Continue?"
+msgstr ""
+
+msgid "Saved changes to {n} switches."
+msgstr ""
+
+msgid "Batch changes reverted."
+msgstr ""
+
+msgid "No switches to change."
+msgstr ""
+
+msgid "Event created."
+msgstr ""
+
+msgid "Event deleted."
+msgstr ""
+
+msgid "Create event"
+msgstr ""
+
+msgid "Save changes"
+msgstr ""
+
+msgid ""
+"Example for a one-hour time change. Keep {when}, {from} and {to} to show "
+"local times."
+msgstr ""
+
+msgid "Leave without saving this event?"
+msgstr ""
+
+msgid ""
+"Approximate dates. Activity and peak dates vary by year. Adjust the dates "
+"here if needed."
+msgstr ""
+
+msgid "Dismiss notice"
+msgstr ""
+
+msgid "Year"
+msgstr ""
+
+msgid "Bulk actions"
+msgstr ""
+
+msgid "Apply to"
+msgstr ""
+
+msgid "Filtered rows"
+msgstr ""
+
+msgid "Entire calendar"
+msgstr ""
+
+msgid "Action"
+msgstr ""
+
+msgid "Enable"
+msgstr ""
+
+msgid "Disable"
+msgstr ""
+
+msgid "Invert selection"
+msgstr ""
+
+msgid "Previews"
+msgstr ""
+
+msgid "Anniversary number %d"
+msgstr ""
+
+msgid "First anniversary"
+msgstr ""
+
+msgid "Andy García"
+msgstr ""
+
+msgid "Meet Andy García"
+msgstr ""
+
+msgid "Learn WordPress from scratch"
+msgstr ""
+
+msgid ""
+"Personal training to create and run your website, blog or online store with "
+"WordPress and AI."
+msgstr ""
+
+msgid "Explore the WordPress course"
+msgstr ""
+
+msgid "How it works"
+msgstr ""
+
+msgid "Preview panel"
+msgstr ""
+
+msgid "{when} – clocks forward from {from} to {to}. Coffee?"
+msgstr ""
+
+msgid "{when} – clocks back from {from} to {to}. Enjoy the extra time!"
+msgstr ""
+
+msgid ""
+"Today is a quiet day. Here we share stories about special dates and "
+"anniversaries."
+msgstr ""
+
+msgid "Copy code"
+msgstr ""
+
+msgid "Go to the shop"
+msgstr ""
+
+msgid "Choose an unused slug."
+msgstr ""
+
+msgid "What are we celebrating today?"
+msgstr ""
+
+msgid "The page changed. Reload before continuing."
+msgstr ""
+
+msgid "Check Pages and file permissions."
+msgstr ""
+
+msgid "Walk and campaign"
+msgstr ""
+
+msgid "Also show the link at farewell"
+msgstr ""
+
+msgid "Click a character to see its link. Customize it in the calendar."
+msgstr ""
+
+msgid "Daily page"
+msgstr ""
+
+msgid "No page"
+msgstr ""
+
+msgid "Create draft"
+msgstr ""
+
+msgid "Edit page"
+msgstr ""
+
+msgid "Original content"
+msgstr ""
+
+msgid "Manual changes detected"
+msgstr ""
+
+msgid "Move to trash?"
+msgstr ""
+
+msgid "Move to trash"
+msgstr ""
+
+msgid "The default link works after publication. Uninstalling keeps the page."
+msgstr ""
+
+msgid "Public coupon for all events"
+msgstr ""
+
+msgid "No gift"
+msgstr ""
+
+msgid "Interact with %s"
+msgstr ""
+
+msgid "Those are meteors, Sancho. Even giants cannot throw that far!"
+msgstr ""
+
+msgid "I ordered a broom. Who sent all those shooting stars?"
+msgstr ""
+
+msgid "Tonight the sky needs no filter. Happy birthday, Instagram!"
+msgstr ""
+
+msgid "A shooting star! That message got through in a flash."
+msgstr ""
+
+msgid "The sky is sending sparks. No transaction fee tonight!"
+msgstr ""
+
+msgid "More information"
+msgstr ""
+
+msgid ""
+"Calendar time zone · {zone}. Clock alerts follow the visitor’s local time."
+msgstr ""
+
+msgid "Story on the daily page"
+msgstr ""
+
+msgid "Hide the link for this event"
+msgstr ""
+
+msgid ""
+"Restore the original settings? Custom events and messages will be removed. "
+"Pages and coupons will be kept."
+msgstr ""
+
+msgid "Could not complete the operation."
+msgstr ""
+
+msgid "Optional IANA/RDAP lookup. Registration may predate launch."
+msgstr ""
+
+msgid "Custom events"
+msgstr ""
+
+msgid "Restore defaults"
+msgstr ""
+
+msgid "Export settings"
+msgstr ""
+
+msgid "Import settings"
+msgstr ""
+
+msgid ""
+"December 28 is a day for gentle pranks in Spain. Watch your back for a paper"
+" figure!"
+msgstr ""
+
+msgid "The region commemorates the referendum on Andalusian autonomy."
+msgstr ""
+
+msgid "Carnival fills streets with costumes, music and satire before Lent."
+msgstr ""
+
+msgid ""
+"The week between Palm Sunday and Easter brings centuries of music and art "
+"into the streets."
+msgstr ""
+
+msgid ""
+"World Book Day celebrates readers, writers and the stories that travel "
+"between them."
+msgstr ""
+
+msgid ""
+"The Earth crosses a trail left by comet Swift–Tuttle. Look for meteors away "
+"from city lights."
+msgstr ""
+
+msgid "April brings meteors that seem to radiate from Lyra, near Vega."
+msgstr ""
+
+msgid ""
+"Particles from Halley’s comet create bright streaks that seem to come from "
+"Orion."
+msgstr ""
+
+msgid "Day 256 celebrates programmers. A byte has 256 possible values."
+msgstr ""
+
+msgid ""
+"Carved pumpkins turn into lanterns for a night of costumes and ghost "
+"stories."
+msgstr ""
+
+msgid ""
+"CERN made the software behind the Web freely available for others to build "
+"on."
+msgstr ""
+
+msgid ""
+"WordPress began as a blogging project and grew into a platform for websites "
+"and shops."
+msgstr ""
+
+msgid ""
+"PHP started as tools for a personal home page. It now powers platforms like "
+"WordPress."
+msgstr ""
+
+msgid ""
+"WooCommerce brought product catalogues, carts and orders into WordPress."
+msgstr ""
+
+msgid ""
+"ChatGPT brought conversational AI to a broad audience through a simple text "
+"box."
+msgstr ""
+
+msgid ""
+"Anthropic introduced Claude as an assistant for conversation and writing."
+msgstr ""
+
+msgid "Google renamed its conversational assistant Bard to Gemini."
+msgstr ""
+
+msgid "Grok joined the wave of conversational assistants with a playful tone."
+msgstr ""
+
+msgid ""
+"Some systems count seconds since 1970 using a signed 32-bit number. That "
+"counter reaches its limit in January 2038."
+msgstr ""
+
+msgid ""
+"Metrology makes measurements comparable between laboratories, factories and "
+"homes."
+msgstr ""
+
+msgid "When clocks go forward, check appointments across time zones."
+msgstr ""
+
+msgid ""
+"The first iPhone combined a phone, music player and web browser with a touch"
+" interface."
+msgstr ""
+
+msgid ""
+"Logic connects philosophy and computing. Even a search combining two "
+"conditions uses it."
+msgstr ""
+
+msgid ""
+"Data Protection Day invites us to check what information we share and why."
+msgstr ""
+
+msgid ""
+"Safer Internet Day encourages families and educators to talk about online "
+"life."
+msgstr ""
+
+msgid ""
+"This day celebrates women in science and encourages girls to explore "
+"research careers."
+msgstr ""
+
+msgid "Engineering turns scientific ideas into solutions for everyday needs."
+msgstr ""
+
+msgid ""
+"Tim Berners-Lee proposed linking documents to help researchers at CERN share"
+" information."
+msgstr ""
+
+msgid "Digital learning can bring a classroom to anyone with a connection."
+msgstr ""
+
+msgid ""
+"Water is essential to daily life and also helps cool some data centres."
+msgstr ""
+
+msgid ""
+"Forecasts combine measurements from weather stations, satellites and "
+"computer models."
+msgstr ""
+
+msgid "Yuri Gagarin orbited Earth aboard Vostok 1."
+msgstr ""
+
+msgid ""
+"Researchers across the world worked together to read the human genetic "
+"blueprint."
+msgstr ""
+
+msgid ""
+"Light carries data through the optical fibres that connect cities and "
+"continents."
+msgstr ""
+
+msgid ""
+"From telegraphs to mobile networks, common standards make communication "
+"possible."
+msgstr ""
+
+msgid ""
+"Try navigating a website using only a keyboard to see why visible focus "
+"matters."
+msgstr ""
+
+msgid ""
+"Repairing a device can extend its useful life and reduce electronic waste."
+msgstr ""
+
+msgid "Valentina Tereshkova orbited Earth aboard Vostok 6."
+msgstr ""
+
+msgid ""
+"Alan Turing explored the limits of computation and the idea of machine "
+"intelligence."
+msgstr ""
+
+msgid "Linus Torvalds announced a project that grew into the Linux kernel."
+msgstr ""
+
+msgid "Chrome helped make the browser a place to run complex applications."
+msgstr ""
+
+msgid "A university project to organize web search became a company."
+msgstr ""
+
+msgid ""
+"Stratospheric ozone absorbs much of the ultraviolet radiation from the Sun."
+msgstr ""
+
+msgid "NASA began operations to investigate flight and explore space."
+msgstr ""
+
+msgid "X-rays let doctors see bones without surgery."
+msgstr ""
+
+msgid "Firefox brought tabbed browsing and extensions to a wider public."
+msgstr ""
+
+msgid "Science thrives when people share results that others can check."
+msgstr ""
+
+msgid ""
+"Early Windows brought a graphical interface to computers running MS-DOS."
+msgstr ""
+
+msgid ""
+"Darwin described how natural selection can change populations over "
+"generations."
+msgstr ""
+
+msgid "The first SMS carried a Christmas greeting from a computer to a phone."
+msgstr ""
+
+msgid ""
+"GitHub gave developers a meeting place to share code and review changes."
+msgstr ""
+
+msgid "The first .com domain was registered before the Web existed."
+msgstr ""
+
+msgid ""
+"Ethernet grew from an idea for connecting computers in a local network."
+msgstr ""
+
+msgid ""
+"IPv6 expands the number of addresses available to devices on the Internet."
+msgstr ""
+
+msgid ""
+"The App Store made it possible to install third-party applications directly "
+"on an iPhone."
+msgstr ""
+
+msgid "jQuery simplified JavaScript tasks across different browsers."
+msgstr ""
+
+msgid ""
+"PDF helps preserve the layout of a document across different computers."
+msgstr ""
+
+msgid ""
+"An early bitcoin transaction sent coins from Satoshi Nakamoto to Hal Finney."
+msgstr ""
+
+msgid ""
+"Ethereum lets developers run programs known as smart contracts on a shared "
+"network."
+msgstr ""
+
+msgid "Let’s Encrypt helped automate the certificates needed for HTTPS."
+msgstr ""
+
+msgid "Joomla launched as a community project for managing web content."
+msgstr ""
+
+msgid "Instagram made it easy to publish photos from a phone and add filters."
+msgstr ""
+
+msgid "Facebook began as a social network for university students."
+msgstr ""
+
+msgid "A short post opened the history of Twitter, later renamed X."
+msgstr ""
+
+msgid ""
+"LinkedIn connects people through their work and professional interests."
+msgstr ""
+
+msgid ""
+"Today we celebrate another year of this domain. Thanks for being part of its"
+" story."
+msgstr ""
+
+msgid "Choose a published page or enter a link."
+msgstr ""
+
+msgid ""
+"Replace settings and custom events with this copy? Check the links before "
+"importing."
+msgstr ""
+
+msgid "Pause"
+msgstr ""
+
+msgid "Skip"
+msgstr ""
+
+msgid "The draft changed. Reload and review it first."
+msgstr ""
+
+msgid "Unavailable"
+msgstr ""
+
+msgid "Search the full list"
+msgstr ""
+
+msgid "More results"
+msgstr ""
+
+msgid "Positions are measured from the side where the character enters."
+msgstr ""
+
+msgid "Page slug"
+msgstr ""
+
+msgid "View page ↗"
+msgstr ""
+
+msgid "Preview ↗"
+msgstr ""
+
+msgid "Publish for everyone?"
+msgstr ""
+
+msgid "Publish"
+msgstr ""
+
+msgid "Daily story or next event. Exclude the page from your cache."
+msgstr ""
+
+msgid "Only choose a coupon intended for public use."
+msgstr ""
+
+msgid "Show one more interval"
+msgstr ""
+
+msgid "Show {n} more intervals"
+msgstr ""
+
+msgid "Matches in this batch: {n}"
+msgstr ""
+
+msgid "View custom events"
+msgstr ""
+
+msgid "Cybersecurity"
+msgstr ""
+
+msgid "Recover previous settings"
+msgstr ""
+
+msgid "Restores the copy saved before the last reset or import in this tab."
+msgstr ""
+
+msgid ""
+"Web and high-performance eCommerce developer by vocation. WordPress, SEO and"
+" AI. No magic potions or miracles."
+msgstr ""
+
+msgid ""
+"I bring over 30 years of experience and custom tools to your website so you "
+"can focus on selling."
+msgstr ""
+
+msgid "Contact Andy21.com"
+msgstr ""
+
+msgid ""
+"International Cat Day celebrates the cats we live with. Give them a quiet "
+"hideaway and a few minutes of play today."
+msgstr ""
+
+msgid ""
+"On 18 September 2002 iRobot introduced Roomba. A household chore became an "
+"everyday example of robotics."
+msgstr ""
+
+msgid ""
+"On 12 May 2017 ransomware disrupted organizations across the world, "
+"including the British health service. When did you last test a backup?"
+msgstr ""
+
+msgid ""
+"On 26 June 2024 Hong Kong authorities explained a fraud reported in January."
+" A video meeting had been fabricated. A separate call can help confirm "
+"payment requests."
+msgstr ""
+
+msgid ""
+"On 27 August 2025 Anthropic reported a campaign involving data theft and "
+"extortion assisted by AI. A response plan starts with knowing whom to "
+"contact."
+msgstr ""
+
+msgid ""
+"On 13 November 2025 Anthropic described an espionage operation it had "
+"detected in September. The company reported that AI agents carried out part "
+"of the work."
+msgstr ""
+
+msgid "International Cat Day"
+msgstr ""
+
+msgid "Humans built this to clean. We booked a ride."
+msgstr ""
+
+msgid "My turn! You drove yesterday."
+msgstr ""
+
+msgid "Roomba anniversary"
+msgstr ""
+
+msgid "The first Roomba was unveiled today. The cats took it from there."
+msgstr ""
+
+msgid "Which task would you automate in your business?"
+msgstr ""
+
+msgid "WannaCry"
+msgstr ""
+
+msgid "WannaCry disrupted hospitals around the world."
+msgstr ""
+
+msgid "How long would recovery take at your business?"
+msgstr ""
+
+msgid "A fake video call"
+msgstr ""
+
+msgid "Hong Kong described how AI was used to impersonate colleagues."
+msgstr ""
+
+msgid "How do you confirm an urgent payment request?"
+msgstr ""
+
+msgid "AI and digital extortion"
+msgstr ""
+
+msgid ""
+"Anthropic reported an AI-assisted campaign targeting 17 or more "
+"organizations."
+msgstr ""
+
+msgid "Who would you call first if your data leaked?"
+msgstr ""
+
+msgid "The attack on Dyn"
+msgstr ""
+
+msgid "An attack on a DNS provider made many sites unreachable."
+msgstr ""
+
+msgid "How would customers reach you if your site went down?"
+msgstr ""
+
+msgid "AI and cyber espionage"
+msgstr ""
+
+msgid "Anthropic reported a cyber espionage campaign using AI agents."
+msgstr ""
+
+msgid "Who watches your website while you sleep?"
+msgstr ""
+
+msgid "Cybersecurity specialist"
+msgstr ""
+
+msgid "Mickey and Minnie"
+msgstr ""
+
+msgid ""
+"The cast at the observatory with Mickey and Minnie playing on a robot "
+"vacuum."
+msgstr ""
+
+msgid ""
+"Choose zero to stop automatic walks without disabling previews or "
+"shortcodes. One visit shares the limit across tabs of this site. For "
+"repeats, the interval starts when the walk ends. The next walk waits for a "
+"visible tab."
+msgstr ""
+
+msgid ""
+"Both stops are measured from the side the character enters. Click or tap to "
+"reveal its link, or show it at farewell too. Pause, resume or skip the walk."
+" Escape skips it. Reduced motion is respected. Checkout is excluded."
+msgstr ""
+
+msgid ""
+"The year selector previews coverage. Edits apply every year. Use the name or"
+" pencil to edit dates and messages. Restore the original dates for movable "
+"events. Use {edad} for anniversaries. Test here or on the homepage and "
+"download poses from the preview."
+msgstr ""
+
+msgid ""
+"Add up to 20 events in day/month format. Leave the end empty for one day. An"
+" earlier end crosses New Year. Filters only change the view. Review the "
+"scope before confirming a batch. Undo it before reloading or running another"
+" batch."
+msgstr ""
+
+msgid ""
+"Custom dates take priority in creation order, followed by the domain "
+"anniversary and edited dates. Clock changes follow the visitor’s time zone. "
+"Meteor windows are approximate. When a shower coincides with another event, "
+"the daily story also explains the meteors."
+msgstr ""
+
+msgid "Daily page and gift"
+msgstr ""
+
+msgid ""
+"Select a page or create a draft. New drafts use a full-width template when "
+"clearly available. Preview before publishing. Default links need a public "
+"page. Custom links take priority. Search or load more results to find pages "
+"and coupons."
+msgstr ""
+
+msgid ""
+"[a21ef_regalo] offers the same public WooCommerce coupon on active dates. "
+"Copying the code does not apply it. The cart checks the discount and any "
+"extra rules. Email-restricted, expired or exhausted coupons stay hidden."
+msgstr ""
+
+msgid "Storage and performance"
+msgstr ""
+
+msgid ""
+"Automatic playback needs HTTPS, Web Locks and session storage. The drawing "
+"and player load only when needed. Refresh page caches after edits and at "
+"least every 31 days. Upcoming messages are public. The optional domain "
+"lookup contacts IANA and the registry."
+msgstr ""
+
+msgid ""
+"Export omits page and coupon IDs. Check both after importing. The last "
+"import or reset can be undone in this tab if session storage is available. "
+"Deactivating keeps the settings file in uploads. The uninstall switch "
+"controls its removal."
+msgstr ""
+
+msgid "Your coupon for today"
+msgstr ""
+
+msgid "Save %s%% on eligible items"
+msgstr ""
+
+msgid "Save %s on your order"
+msgstr ""
+
+msgid "Save %s per eligible item"
+msgstr ""
+
+msgid "Free shipping for eligible destinations"
+msgstr ""
+
+msgid "Valid through %s, inclusive."
+msgstr ""
+
+msgid "Valid until %1$s at %2$s."
+msgstr ""
+
+msgid "Minimum spend of %s."
+msgstr ""
+
+msgid "Maximum spend of %s."
+msgstr ""
+
+msgid "Free shipping where available."
+msgstr ""
+
+msgid "Cannot be combined with other coupons."
+msgstr ""
+
+msgid "Sale items are excluded."
+msgstr ""
+
+msgid "Maximum uses per customer: %d."
+msgstr ""
+
+msgid "Maximum units per order: %d."
+msgstr ""
+
+msgid "Limited to %d uses in total."
+msgstr ""
+
+msgid ""
+"Copy this discount code and apply it in your cart before paying. Check the "
+"final total before placing your order."
+msgstr ""
+
+msgid ""
+"The shooting stars in the animation celebrate a meteor shower active around "
+"this date."
+msgstr ""
+
+msgid ""
+"Each December, Earth crosses a trail of debris from the asteroid Phaethon. "
+"As the grains enter our atmosphere, they leave bright streaks that seem to "
+"come from Gemini. Look up from a dark place with the naked eye."
+msgstr ""
+
+msgid "Included products"
+msgstr ""
+
+msgid "Excluded products"
+msgstr ""
+
+msgid "Included categories"
+msgstr ""
+
+msgid "Excluded categories"
+msgstr ""
+
+msgid "check the selection in your cart"
+msgstr ""
+
+msgid ""
+"At Christmas, a phone call can be a gift too. Who would you like to call "
+"today?"
+msgstr ""
+
+msgid ""
+"On 5 January, families across Spain watch the Three Kings parade. Many "
+"children leave their shoes out before bed and look for presents beside them "
+"in the morning."
+msgstr ""
+
+msgid ""
+"May the fourth sounds like May the Force, the opening words of a famous Star"
+" Wars greeting. That is why fans celebrate on 4 May."
+msgstr ""
+
+msgid ""
+"Imagine deleting a file by mistake. Could you get it back? Restoring a test "
+"file is a simple way to check a backup."
+msgstr ""
+
+msgid ""
+"On some days, 23:59:59 UTC was followed by 23:59:60. That extra second "
+"helped keep our clocks in step with the rotation of the Earth."
+msgstr ""
+
+msgid ""
+"When the clocks go back, the same time occurs twice. If a meeting falls in "
+"that hour, specify whether it takes place before or after the change."
+msgstr ""
+
+msgid ""
+"Wikipedia and Drupal share a birthday. One brings people together to write "
+"an encyclopedia. The other helps teams build and maintain websites."
+msgstr ""
+
+msgid ""
+"A commit records a set of changes in Git. The first one started a history "
+"that lets developers see what changed, who changed it and why."
+msgstr ""
+
+msgid ""
+"A moth trapped in a relay disrupted a computer. The team taped it into the "
+"logbook. Engineers already called faults bugs, but this one really had "
+"wings."
+msgstr ""
+
+msgid ""
+"A style sheet tells your browser how to display a page. With CSS you can "
+"change the colours, fonts and layout without editing the text."
+msgstr ""
+
+msgid ""
+"The plan was to send LOGIN between two computers. Only LO got through before"
+" the system stopped. That was the first message on ARPANET, a precursor to "
+"the Internet."
+msgstr ""
+
+msgid ""
+"In 1988, a program called the Morris worm spread from computer to computer "
+"over the Internet. So many copies accumulated that some machines could "
+"barely run."
+msgstr ""
+
+msgid ""
+"AES is a standard for encrypting data. For example, it can protect the files"
+" on a laptop so that someone who finds it cannot simply read them."
+msgstr ""
+
+msgid ""
+"When you type a domain name, DNS finds its address. On 21 October 2016, an "
+"attack on DNS provider Dyn made many sites hard to reach even when their "
+"servers were running."
+msgstr ""
+
+msgid "I’ve got a present for you. Where did I park the sleigh?"
+msgstr ""
+
+msgid "I even keep a backup of my backup."
+msgstr ""
+
+msgid ""
+"[a21ef_foto_grupo] displays the photo. [a21ef_hoy] shows the greeting,"
+" story and farewell, or the next event on quiet days. Exclude the daily page"
+" from full-page caching. Uninstalling keeps the page. Check for manual edits"
+" before moving it to the trash."
+msgstr ""
+
+msgid "You do not have permission to preview scenes."
+msgstr ""
+
+msgid "Your session has expired. Reload the settings page."
+msgstr ""
+
+msgid "No scene selected."
+msgstr ""
+
+msgid "Scene not available. Check the event settings."
+msgstr ""
+
+msgid "Could not connect to the server. Try again."
+msgstr ""
+
+msgid "Unexpected server response (HTTP {status}). Reload or try again."
+msgstr ""
+
+msgid "Could not load the animation files. Try again."
+msgstr ""

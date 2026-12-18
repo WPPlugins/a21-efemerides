@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg"><svg class="actor" data-lado="derecha" viewBox="0 0 120 132">
+ <defs>
+  <linearGradient id="tela" x2=".95" y2=".25"><stop stop-color="#343047"/><stop offset=".42" stop-color="#695677"/><stop offset=".76" stop-color="#4c3c59"/><stop offset="1" stop-color="#2f2939"/></linearGradient>
+  <radialGradient id="piel" cx=".35" cy=".3" r=".75"><stop stop-color="#ffdeb9"/><stop offset=".7" stop-color="#dfaa83"/><stop offset="1" stop-color="#b7795e"/></radialGradient>
+  <linearGradient id="oro" x2=".9" y2=".4"><stop stop-color="#986d38"/><stop offset=".45" stop-color="#f8d585"/><stop offset="1" stop-color="#987443"/></linearGradient>
+  <linearGradient id="mar" x2=".9" y2=".3"><stop stop-color="#207577"/><stop offset=".45" stop-color="#66bcaa"/><stop offset="1" stop-color="#24787c"/></linearGradient>
+ </defs><style>.mazo{transform-origin:42px 69px;animation:redoble .72s ease-in-out infinite alternate}.saludo .mazo{animation:redoble .23s ease-in-out 6 alternate}@keyframes redoble{to{transform:rotate(24deg)}}
+ @media(prefers-reduced-motion:reduce){.actor *{animation:none!important}}</style>
+ <ellipse cx="60" cy="128" rx="26" ry="2.4" fill="#352c37" opacity=".17"/>
+
+<path d="M45 115l-2 10q-8 5-11 0l6-9m28 0 8 8q9 5 12 0l-10-10" fill="#352e32"/>
+<path d="M49 42q11-5 22 0l7 17 10 60q-12 8-25 4-16 5-34-2l14-62z" fill="url(#tela)" stroke="#3b3047"/>
+<path d="M49 75l-8 44m19-44-1 45m9-45 8 44" fill="none" stroke="#ad95b2" opacity=".55"/>
+<path d="M47 24q-6-13 7-17 17-6 23 10l-2 17-25 3z" fill="#48312b"/>
+<ellipse cx="61" cy="26" rx="13" ry="16" fill="url(#piel)"/>
+<path d="M47 26q-3-21 16-21 13 0 14 17-10-2-15-9-5 9-15 13" fill="#493129"/>
+<path d="M52 27q2-2 5 0m7 0q3-2 5 0" fill="none" stroke="#483129" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M57 34q4 3 8-1" fill="none" stroke="#a3584c" stroke-width="1.5" stroke-linecap="round"/><ellipse cx="46" cy="23" rx="5" ry="8" fill="#4a332d"/>
+<path d="M49 42l10 11 12-11m-23 2 24 31" fill="none" stroke="url(#oro)" stroke-width="3"/>
+<path d="M48 75q17 4 29-1" fill="none" stroke="#dec086" stroke-width="3"/>
+<path d="M50 72l38-5 3 22q-15 10-37 5z" fill="#803f35" stroke="#553631"/>
+<path d="M52 74l7 18 5-20 8 18 5-20 9 17" fill="none" stroke="#e0bf83" stroke-width="2"/>
+<ellipse cx="69" cy="70" rx="20" ry="5" transform="rotate(-7 69 70)" fill="#f3e5c4" stroke="#bb985e" stroke-width="2.5"/>
+<path d="M49 47q-8 7-13 18l7 7 11-16" fill="url(#tela)"/>
+<path d="M73 47q8 2 13 11l-5 5-10-9" fill="url(#tela)"/>
+<path d="M84 60l-12 8" stroke="#af895d" stroke-width="2.8"/><circle cx="83" cy="60" r="4" fill="url(#piel)"/>
+<g class="mazo"><path d="M40 69l19-11" stroke="#bd9869" stroke-width="3"/><circle cx="60" cy="57" r="3" fill="#e1c49b"/></g><circle cx="41" cy="69" r="4.3" fill="url(#piel)"/></svg></svg>
